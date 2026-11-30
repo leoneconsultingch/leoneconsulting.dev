@@ -1,0 +1,99 @@
+{
+  "approval": {
+    "by": "Mario Leone",
+    "at": "2026-11-30",
+    "digest": "76da155982bee4480eb0cca54b723ef6cb3968f805aeb8d467ea8f4da5e34795"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-11-30",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "An experiment in performance",
+        "it": "Un esperimento sulle prestazioni"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Hugging Face has published an inference optimization experiment for Inkling 2 Mini, a model that accepts multimodal inputs. The authors compared configurations and report improvements in both single-user speed and aggregate throughput with multiple users.",
+          "The described protocol compared candidates with control configurations and checked long contexts, concurrency and output equivalence under defined conditions. These are results from the provider's experiment: they do not automatically establish the performance or quality another business will obtain."
+        ],
+        "it": [
+          "Hugging Face ha pubblicato un esperimento di ottimizzazione dell'inferenza per Inkling 2 Mini, modello con input multimodali. Gli autori hanno confrontato configurazioni diverse e dichiarano miglioramenti sia nella velocità per un singolo utente sia nella capacità aggregata con più utenti.",
+          "Il protocollo descritto prevedeva confronti con configurazioni di controllo e verifiche su contesti lunghi, concorrenza ed equivalenza delle risposte in condizioni definite. Sono risultati riferiti all'esperimento del fornitore: non indicano automaticamente prestazioni o qualità ottenibili in un'altra azienda."
+        ]
+      },
+      "sourceIds": [
+        "huggingface-inkling"
+      ]
+    },
+    {
+      "heading": {
+        "en": "From a technical test to document work",
+        "it": "Dalla prova tecnica al lavoro sui documenti"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an SME, a starting point could be extracting fields from a limited set of documents, with a person assigned to check every result. Before testing, agree which fields to read, which formats to include and what to do when information is missing or ambiguous.",
+          "Speed alone does not show whether the work is reliable. A useful comparison includes clear documents and difficult cases, correct and incomplete answers, and the time needed to fix errors. Each extracted value should also be traceable to the relevant document.",
+          "A local model may be an option when a business wants to decide where documents are processed. Location alone, however, does not establish who can access the data or how copies and results are handled: those questions need specific decisions and controls."
+        ],
+        "it": [
+          "Per una PMI, un punto di partenza può essere l'estrazione di campi da un insieme circoscritto di documenti, con una persona incaricata di controllare ogni risultato. Prima della prova conviene concordare quali campi leggere, quali formati includere e cosa fare quando un dato manca o è ambiguo.",
+          "La velocità da sola non dice se il lavoro è affidabile. Un confronto utile include documenti leggibili e casi difficili, risposte corrette e incomplete, oltre al tempo necessario per correggere gli errori. Occorre anche verificare che ogni valore estratto sia riconducibile al documento pertinente.",
+          "Un modello locale può essere una scelta da valutare quando l'azienda vuole definire dove vengono elaborati i documenti. La collocazione, però, non basta a stabilire chi possa accedere ai dati o come vengano gestite copie e risultati: questi aspetti richiedono decisioni e controlli specifici."
+        ]
+      },
+      "sourceIds": [
+        "huggingface-inkling"
+      ]
+    },
+    {
+      "heading": {
+        "en": "How to decide whether to proceed",
+        "it": "Come decidere se proseguire"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "We would compare the trial with the current process using the same sample and agreed criteria: field accuracy, cases requiring review, total time and the effort needed to manage the system. Repeat the checks when document types or the configuration change.",
+          "Before integrating results into a business system, define which data may be transferred, who approves the transfer and how an incorrect record can be corrected. A decision to expand use should depend on results observed in the business workflow, not solely on published benchmarks."
+        ],
+        "it": [
+          "Proporremmo di confrontare la prova con il processo attuale usando lo stesso campione e criteri concordati: correttezza dei campi, casi da revisionare, tempo complessivo e impegno necessario alla gestione. Vale la pena ripetere i controlli quando cambiano i tipi di documento o la configurazione.",
+          "Prima di integrare il risultato in un gestionale, definire quali dati possono essere trasferiti, chi approva il passaggio e come correggere una registrazione errata. La decisione di estendere l'uso dovrebbe dipendere dai risultati osservati sul processo aziendale, non soltanto dai benchmark pubblicati."
+        ]
+      },
+      "sourceIds": [
+        "huggingface-inkling"
+      ]
+    }
+  ],
+  "slug": "modelli-locali-verificare-oltre-benchmark",
+  "sources": [
+    {
+      "checkedAt": "2026-11-30",
+      "id": "huggingface-inkling",
+      "publishedAt": "2026-11-25",
+      "publisher": "Hugging Face",
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+    }
+  ],
+  "summary": {
+    "en": "An experiment published by Hugging Face shows how configuration can affect model performance. For an SME, choosing a model also requires tests on its own documents, quality checks and an assessment of the complete workflow.",
+    "it": "Un esperimento pubblicato da Hugging Face mostra come la configurazione possa influire sulle prestazioni di un modello. Per una PMI, la scelta richiede anche prove sui propri documenti, controlli di qualità e una valutazione del processo completo."
+  },
+  "title": {
+    "en": "Local models: what to check beyond benchmarks",
+    "it": "Modelli locali: cosa verificare oltre ai benchmark"
+  },
+  "topic": {
+    "en": "Local models and document AI",
+    "it": "Modelli locali e AI documentale"
+  },
+  "updatedAt": "2026-11-30"
+}
