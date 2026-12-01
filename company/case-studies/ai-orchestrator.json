@@ -1,0 +1,89 @@
+{
+  "slug": "ai-orchestrator",
+  "title": "Orchestrazione e osservabilità sovrana di agenti CLI",
+  "client": "Interno (Leone Consulting)",
+  "sector": "AI Agents",
+  "published": false,
+
+  "problem": {
+    "description": "Più CLI agentiche (OpenCode, Codex, Claude Code) usate quotidianamente su progetti diversi: ognuna ha il proprio formato di transcript, le proprie metriche e nessuna visibilità unificata su token e costi. Le piattaforme SaaS di tracciamento richiedono di inviare trace e dati fuori dalla propria macchina, il che è incompatibile con un principio di sovranità del dato.",
+    "painPoints": [
+      "Nessuna vista unificata di token e costi tra CLI agentiche diverse",
+      "Metriche non confrontabili: ogni strumento conteggia i token a modo suo",
+      "Osservabilità cloud implica dati e trace fuori dalla propria macchina"
+    ]
+  },
+
+  "constraints": {
+    "timeline": "Fasi (inventario, adapter, rollup), dal 2026",
+    "budget": "Interno: Langfuse self-hosted, zero costi SaaS",
+    "technical": [
+      "Parse dei transcript nativi di ogni CLI senza modificarne il comportamento",
+      "Normalizzazione dei token tra provider con modelli, contatori e prezzi diversi",
+      "Stack di tracciamento interamente locale, in rete interna"
+    ],
+    "compliance": [
+      "Nessun dato o trace lascia la macchina: solo codice nel repository"
+    ]
+  },
+
+  "solution": {
+    "architecture": "Orchestrazione con stack Langfuse self-hosted locale in rete Docker interna. Adapter per ogni CLI: plugin pinnato per OpenCode, parser dei transcript JSONL per Codex e Claude Code. Libreria di token normalizzati (approssimazione caratteri/4) con rollup permanenti, per confrontare sessioni e provider su una base comune. Configurazione dichiarativa delle sessioni da orchestrare e dei budget da tracciare.",
+    "keyDecisions": [
+      "Langfuse self-hosted in rete interna: osservabilità senza dati fuori dalla macchina",
+      "Adapter per CLI invece di wrapper invasivi: parsing dei transcript nativi (plugin, JSONL)",
+      "Token normalizzati (caratteri/4) per metriche confrontabili tra provider eterogenei",
+      "Rollup permanenti per aggregare sessioni e budget senza ritracciare tutto da zero"
+    ],
+    "approach": "Inventario prima dell'orchestrazione: mappatura delle CLI e dei formati di transcript, poi adapter incrementali, infine aggregazione permanente delle metriche."
+  },
+
+  "results": {
+    "metrics": [
+      {
+        "label": "CLI agentiche integrate",
+        "value": "[DA COMPLETARE]",
+        "isProxy": false,
+        "description": "Numero di CLI con adapter attivo e trace raccolte localmente"
+      },
+      {
+        "label": "Sessioni tracciate / rollup permanenti",
+        "value": "[DA COMPLETARE]",
+        "isProxy": false,
+        "description": "Volumi di sessioni e aggregati permanenti al momento della pubblicazione"
+      }
+    ],
+    "impact": "Sessioni agentiche di CLI diverse tracciate in un unico osservatorio locale, con token e costi confrontabili; nessun dato lascia la macchina. Metriche consolidate: [DA COMPLETARE]."
+  },
+
+  "tech": {
+    "stack": [
+      "TypeScript",
+      "Langfuse (self-hosted)",
+      "Docker",
+      "Parsing transcript JSONL"
+    ],
+    "tools": [
+      "Adapter CLI (plugin OpenCode, parser Codex/Claude Code)",
+      "Libreria token normalizzati (caratteri/4)",
+      "Rollup permanenti di sessioni e budget"
+    ]
+  },
+
+  "role": [
+    "Architettura dell'orchestrazione e dello stack di tracciamento locale",
+    "Adapter per le CLI agentiche (plugin, parser transcript)",
+    "Libreria di normalizzazione token e rollup permanenti",
+    "Deploy self-hosted in rete interna"
+  ],
+
+  "links": {
+    "screenshots": []
+  },
+
+  "metadata": {
+    "duration": "Fasi incrementali dal 2026",
+    "year": 2026,
+    "language": "it"
+  }
+}
