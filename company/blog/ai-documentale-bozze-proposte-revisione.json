@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone",
+    "at": "2026-12-03",
+    "digest": "c1851922fa285d59b64f5cdeb446e51098380031ccf0b80b3e8dba73153c9a00"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-03",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "The case described by OpenAI",
+        "it": "Il caso raccontato da OpenAI"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "In an article about Intentful, OpenAI describes the use of an assistant for research and proposal preparation. According to the account, the assistant uses company templates available in Google Drive and can take an earlier proposal as a reference when preparing a new draft.",
+          "The article also describes integrations with work tools and review of the text by the person responsible. The case illustrates a possible document workflow; it is not an independent assessment of its effectiveness in other companies."
+        ],
+        "it": [
+          "In un articolo dedicato a Intentful, OpenAI descrive l’impiego di un assistente per attività di ricerca e preparazione di proposte. Secondo il racconto, l’assistente usa modelli aziendali disponibili in Google Drive e può prendere una proposta precedente come riferimento per impostare una nuova bozza.",
+          "L’articolo descrive anche l’uso di integrazioni con strumenti di lavoro e la revisione dei testi da parte della responsabile. Il caso illustra un possibile flusso documentale; non costituisce una verifica indipendente della sua efficacia in altre aziende."
+        ]
+      },
+      "sourceIds": [
+        "intentful"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Start with a focused proposal",
+        "it": "Partire da una proposta circoscritta"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an SME, a practical trial could focus on a recurring sales proposal, prepared from an approved template and information selected for that occasion. Before involving the assistant, identify who supplies the content, who checks the draft and who can authorize the final version.",
+          "The template should distinguish standard sections from those requiring input: objectives, planned activities, exclusions and next steps. When information is missing, the draft can mark it for verification, reducing the chance that plausible wording is mistaken for an agreed commitment."
+        ],
+        "it": [
+          "Per una PMI, una prova concreta potrebbe riguardare una proposta commerciale ricorrente, preparata a partire da un modello approvato e da informazioni selezionate per l’occasione. Prima di coinvolgere l’assistente, conviene identificare chi fornisce i contenuti, chi controlla la bozza e chi può autorizzare la versione finale.",
+          "Il modello dovrebbe distinguere le parti standard da quelle da compilare: obiettivi, attività previste, esclusioni e passaggi successivi. Dove manca un’informazione, la bozza può segnalarla come da verificare, evitando che un testo plausibile venga scambiato per un impegno già concordato."
+        ]
+      },
+      "sourceIds": [
+        "intentful"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Keep sources and integrations under control",
+        "it": "Fonti e integrazioni sotto controllo"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Connecting documents and tools can make context easier to gather, but it requires an advance decision about which sources may be used. For the trial, the team can select a limited set of relevant documents and check that they are current and accessible to authorized people.",
+          "Ask that each substantive element of the draft be traceable to a document or an instruction supplied by the team. Dates, names, conditions and references should be checked against the original material. If sources are incomplete or conflict, a person should resolve the uncertainty before external use."
+        ],
+        "it": [
+          "Collegare documenti e strumenti può rendere più semplice raccogliere il contesto, ma richiede una scelta preventiva delle fonti utilizzabili. Per la prova, il team può selezionare un numero limitato di documenti pertinenti e verificare che siano aggiornati e accessibili alle persone autorizzate.",
+          "È utile chiedere che ogni elemento sostanziale della bozza sia riconducibile a un documento o a un’indicazione fornita dal team. Date, nomi, condizioni e riferimenti vanno controllati sul materiale originale. Se le fonti sono incomplete o discordanti, la revisione umana deve risolvere il dubbio prima dell’uso esterno."
+        ]
+      },
+      "sourceIds": [
+        "intentful"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Decide after the trial",
+        "it": "Decidere dopo la prova"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "The working team can compare several assistant-prepared drafts with its usual method, looking at total time, corrections required and missing or incorrect information. Time spent preparing sources and reviewing drafts should also be included in the assessment.",
+          "The decision depends on the actual process: if the template changes often or sources are difficult to verify, the scope may need to be narrowed. Sending the proposal and accepting commitments remain steps that should be clearly assigned to a responsible person."
+        ],
+        "it": [
+          "Il gruppo di lavoro può confrontare alcune bozze preparate con l’assistente con il metodo abituale, osservando il tempo complessivo, le correzioni necessarie e le informazioni mancanti o errate. Anche il tempo dedicato alla preparazione delle fonti e alla revisione fa parte della valutazione.",
+          "La decisione dipende dal processo concreto: se il modello cambia spesso o le fonti sono difficili da verificare, può essere necessario restringere il perimetro. L’invio della proposta e l’accettazione degli impegni restano passaggi da attribuire chiaramente a una persona responsabile."
+        ]
+      },
+      "sourceIds": [
+        "intentful"
+      ]
+    }
+  ],
+  "slug": "ai-documentale-bozze-proposte-revisione",
+  "sources": [
+    {
+      "checkedAt": "2026-11-25",
+      "id": "intentful",
+      "publishedAt": "2026-11-24",
+      "publisher": "OpenAI",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots"
+    }
+  ],
+  "summary": {
+    "en": "A case described by OpenAI shows how document templates and integrations can support proposal drafting. For an SME, the starting point is to define sources, criteria and review responsibilities.",
+    "it": "Un caso descritto da OpenAI mostra l’uso di modelli documentali e integrazioni per preparare proposte. Per una PMI, il punto di partenza è definire fonti, criteri e responsabilità di revisione."
+  },
+  "title": {
+    "en": "Document AI for proposals: from template to review",
+    "it": "AI documentale per le proposte: dal modello alla revisione"
+  },
+  "topic": {
+    "en": "Document AI and integration",
+    "it": "AI documentale e integrazione"
+  },
+  "updatedAt": "2026-11-25"
+}
