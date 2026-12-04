@@ -108,3 +108,24 @@ libero e lo stato bozza è già valido.
 - Auto-publish delle consegne inbox (import manuale ChatGPT): resta con Mario.
 - Aggiornamenti automatici di articoli già pubblicati: il percorso update
   resta quello attuale (approvazione esplicita).
+
+## Addendum — Correzione 2026-12-04 (post-rollout)
+
+Gap emerso dopo il rollout: il flusso del disegno assumeva la consegna del
+runner al diario MissionControl con auto-enqueue su `sync`, ma il runner
+RSS quotidiano reale consegna direttamente a `POST /api/editorial/deliver`
+(`scripts/editorial/delivery.mjs`): l'item restava pending e nessuna
+pubblicazione automatica avveniva. Il flusso principale era rotto.
+
+Correzione (MissionControl, ramo `feat/editorial-deliver-autoenqueue`):
+l'auto-enqueue è agganciato anche a `/deliver`. Alla consegna — nuova bozza
+o revisione che risponde a una changes-request aperta — MissionControl
+esegue le stesse gate del mandato e riporta l'esito nella ricevuta sotto
+`auto` (campo extra compatibile con la validazione della ricevuta in
+`delivery.mjs`). La re-delivery idempotenta (stesso `delivery_id` e stesso
+digest) ritenta l'enqueue se l'item è ancora pending senza blocco attivo;
+un `auto_block` attivo è lasciato al percorso manuale YubiKey. L'ingresso
+loopback accetta quindi anche le revisioni (`parent_id`/`parent_version`)
+validate da `deliver()` contro la richiesta ancora aperta; le consegne di
+origine `chatgpt-report` restano escluse dal percorso automatico. Il flusso
+`sync` dal diario conserva il proprio auto-enqueue.
