@@ -242,3 +242,40 @@ La classificazione di presentazione è in `company/blog-editorial.json`, separat
 La pubblicazione continua a riguardare un solo JSON articolo: il publisher non aggiorna il catalogo. Un articolo pubblicato senza voce resta visibile nell'archivio completo, senza sezione assegnata; aggiungere la classificazione separatamente dopo verifica. Una voce nel catalogo non pubblica né rende visibile una bozza.
 
 Per un nuovo argomento, aggiungere prima etichette italiane e inglesi al registro `topicLabels`: gli identificatori sconosciuti sono rifiutati. Le pagine di sezione e archivio permettono di filtrare per argomento e livello; senza JavaScript mostrano tutti gli articoli.
+
+## Pubblicazione automatica su mandato
+
+Con il mandato durevole concesso in MissionControl (CLI
+`python -m missioncontrol.editorial_mandate grant`, eseguita da Mario), la
+pubblicazione della bozza del runner non richiede il click YubiKey
+sull'articolo: la consegna a `POST /api/editorial/deliver` (o l'import dal
+diario via sync) esegue le gate al momento dell'arrivo, registra l'approval
+sintetica “Mario Leone — delega automatica” e crea un incarico
+`mandate-publish`. La revisione umana resta disponibile a posteriori con il
+ritiro.
+
+Gate e registro incarichi restano lato MissionControl: scanner public-safe
+sul testo finale IT/EN e rate limit di 3 pubblicazioni automatiche su 24
+ore. Un item bloccato resta pending con `auto_block` visibile in Redazione;
+il percorso manuale YubiKey non è mai toccato. Le consegne di origine
+`chatgpt-report` restano fuori dal percorso automatico.
+
+Chi esegue cosa — invariato rispetto al flusso YubiKey:
+
+- worker `mc-editorial-publisher` (MissionControl): oltre a
+  `approve-publish` accetta gli incarichi con autorità `mandate-publish`,
+  che richiedono `job.mandate.id` in forma valida e la by-line delegata del
+  mandato; rifiuta gli incarichi mandate dopo la revoca.
+- publisher `scripts/editorial/publish.mjs`: `prepare` valida le due
+  autorità e la by-line; `submit` committa il solo
+  `company/blog/<slug>.json` con lo stesso perimetro e CAS, aggiungendo il
+  trailer `Editorial-Mandate: <id>` quando si pubblica su mandato;
+  `retract` esegue l'incarico di ritiro riportando il file articolo a
+  bozza (`published=false`, `publishedAt=null`, `approval=null`).
+- Vercel: build e deploy, come per il percorso manuale; il worker verifica
+  le pagine pubbliche IT/EN prima di dichiarare Pubblicato.
+
+Revoca (kill switch): `python -m missioncontrol.editorial_mandate revoke`
+in MissionControl. Consegna e sync smettono di auto-pubblicare, il worker
+rifiuta gli incarichi mandate non ancora sottomessi; il ritiro resta
+l'uscita di sicurezza per gli articoli già pubblicati.
