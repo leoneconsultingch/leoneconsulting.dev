@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone",
+    "at": "2026-12-04",
+    "digest": "491d2e13039c2b6a25babda4f80af15e54322197857528dfad5ae488220020b0"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-04",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What the dashboard shows",
+        "it": "Che cosa mostra la dashboard"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Hugging Face presents a dashboard for local inference performance with llama.cpp on AMD hardware. Users can select hardware, model and build, compare quantizations and observe how results change over time.",
+          "The tests distinguish processing a 512-token input from generating 128 tokens. Both start without prior context; a separate view shows how generation changes as context grows. The benchmark workflow and underlying results are public."
+        ],
+        "it": [
+          "Hugging Face presenta una dashboard dedicata alle prestazioni di inferenza locale con llama.cpp su hardware AMD. Consente di selezionare hardware, modello e build, confrontare diverse quantizzazioni e osservare come cambiano i risultati nel tempo.",
+          "Le prove distinguono l'elaborazione di un input di 512 token dalla generazione di 128 token. Entrambe partono senza contesto precedente; una vista separata mostra come varia la generazione quando il contesto cresce. Il flusso di benchmark e i risultati sottostanti sono pubblici."
+        ]
+      },
+      "sourceIds": [
+        "dashboard"
+      ]
+    },
+    {
+      "heading": {
+        "en": "From a technical measure to document work",
+        "it": "Dalla misura tecnica al lavoro sui documenti"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Dashboard values can guide an initial shortlist, but they do not describe a complete document workflow. A business request may include documents of different lengths, instructions, checks and an answer that needs review. Generation speed alone does not establish whether an extraction is correct or an answer useful.",
+          "For an initial test, an SME could choose a focused task: extract selected fields from sample documents and compare them with values checked by a person. Include incomplete documents and ambiguous cases, and define in advance when the system should flag uncertainty instead of producing an apparently certain value."
+        ],
+        "it": [
+          "I valori della dashboard aiutano a orientare una prima selezione, ma non descrivono da soli un processo documentale completo. Una richiesta aziendale può includere documenti di lunghezza diversa, istruzioni, controlli e una risposta da verificare. La velocità di generazione, presa isolatamente, non dice se l'estrazione sia corretta o se una risposta sia utile.",
+          "Per una prima prova, una PMI potrebbe scegliere un'attività circoscritta: estrarre alcuni campi da documenti di esempio e confrontarli con valori verificati da una persona. Conviene includere documenti incompleti e casi ambigui, definendo in anticipo quando il sistema deve segnalare incertezza invece di produrre un valore apparentemente sicuro."
+        ]
+      },
+      "sourceIds": [
+        "dashboard"
+      ]
+    },
+    {
+      "heading": {
+        "en": "How to set up the comparison",
+        "it": "Come impostare il confronto"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Using the same set of examples for every configuration makes the comparison easier to interpret. Alongside timing, we suggest recording correct fields, omissions, errors and the intervention needed for review. It is also useful to measure the whole process, from preparing the document to the final check.",
+          "Quantization and software version are variables to record alongside the model and machine used in the test. When a configuration changes, repeating the same cases helps determine whether the observed result holds for longer or less orderly documents."
+        ],
+        "it": [
+          "Usare lo stesso insieme di esempi per ogni configurazione rende il confronto più leggibile. Oltre ai tempi, suggeriamo di registrare campi corretti, omissioni, errori e interventi necessari alla revisione. È utile misurare anche il tempo complessivo del processo, dalla preparazione del documento alla verifica finale.",
+          "La quantizzazione e la versione del software diventano variabili da annotare insieme al modello e alla macchina usata nella prova. Se cambia una configurazione, ripetere gli stessi casi aiuta a capire se il risultato osservato regge anche sui documenti più lunghi o meno ordinati."
+        ]
+      },
+      "sourceIds": [
+        "dashboard"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Decide after the test",
+        "it": "Decidere dopo la prova"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Before integrating a model into an operational workflow, establish who reviews results, how errors are corrected and which steps require a human decision. The pilot can remain on sample data until those controls are clear.",
+          "The choice depends on observed behavior in the specific use case and on the organization's needs. Public benchmarks help form testable hypotheses; they do not guarantee accuracy, timing or benefits for a particular SME."
+        ],
+        "it": [
+          "Prima di integrare il modello in un flusso operativo, occorre stabilire chi controlla i risultati, come vengono corretti gli errori e quali passaggi richiedono una decisione umana. Il pilot può restare su dati di esempio finché questi controlli non sono chiari.",
+          "La scelta dipende dal comportamento osservato nel caso concreto e dalle esigenze dell'organizzazione. I benchmark pubblici servono a formulare ipotesi verificabili; non garantiscono accuratezza, tempi o benefici per una specifica PMI."
+        ]
+      },
+      "sourceIds": [
+        "dashboard"
+      ]
+    }
+  ],
+  "slug": "modelli-locali-benchmark-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-11-28",
+      "id": "dashboard",
+      "publishedAt": "2026-11-26",
+      "publisher": "Hugging Face",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    }
+  ],
+  "summary": {
+    "en": "A new dashboard collects local inference measurements for llama.cpp. For an SME, it is a starting point for designing tests around its own documents and workflows, not a prediction of business performance.",
+    "it": "Una nuova dashboard raccoglie misure di inferenza locale con llama.cpp. Per una PMI, è un punto di partenza per progettare prove sui propri documenti e processi, non una previsione delle prestazioni aziendali."
+  },
+  "title": {
+    "en": "Local AI models: how to read benchmarks before a pilot",
+    "it": "Modelli AI locali: come leggere i benchmark prima di un pilot"
+  },
+  "topic": {
+    "en": "Local AI models",
+    "it": "Modelli AI locali"
+  },
+  "updatedAt": "2026-11-28"
+}
