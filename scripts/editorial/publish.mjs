@@ -31,20 +31,44 @@ const canonical = value => Array.isArray(value) ? `[${value.map(canonical).join(
     : JSON.stringify(value);
 export const digest = value => createHash('sha256').update(canonical(value)).digest('hex');
 
+const HUMAN_BY = 'Mario Leone';
+const MANDATE_BY = 'Mario Leone — delega automatica';
+
+function validMandate(value) {
+  return value !== null && typeof value === 'object' && /^[a-f0-9]{64}$/.test(value.id);
+}
+
+// Commit trailers are part of the publication receipt: the job identity, the
+// standing mandate (when publishing under delegation), the approved version
+// and the synthetic session attribution.
+function commitMessage(kind, slug, job) {
+  const trailers = [`Editorial-Publication: ${job.id}`];
+  if (validMandate(job.mandate)) trailers.push(`Editorial-Mandate: ${job.mandate.id}`);
+  if (Number.isInteger(job.version)) trailers.push(`Approved-Version: ${job.version}`);
+  trailers.push(`Agent-Session: editorial-publisher-${job.id}`);
+  const action = kind === 'retract' ? `retract(blog): ${slug}` : `publish(blog): ${slug}`;
+  return `${action}\n\n${trailers.join('\n')}`;
+}
+
 export function prepare(job) {
-  if (!job || job.authorization !== 'approve-publish' || !Number.isInteger(job.version)
+  const mandated = job?.authorization === 'mandate-publish';
+  // Mandate revocation is verified only by MissionControl before submit; this
+  // publisher validates the mandate shape and the delegated by-line identity.
+  if (!job || (!mandated && job.authorization !== 'approve-publish') || !Number.isInteger(job.version)
       || job.version < 1 || !/^[a-f0-9]{64}$/.test(job.id)) throw new Error('Invalid publication authority');
+  if (mandated && !validMandate(job.mandate)) throw new Error('Invalid publication authority');
+  const identity = mandated ? MANDATE_BY : HUMAN_BY;
   const post = structuredClone(validatePost(job.post));
   if (post.published || post.approval !== null || post.publishedAt !== null
       || digest(post) !== job.content_digest || job.approval?.digest !== job.content_digest
-      || job.approval?.version !== job.version || job.approval?.by !== 'Mario Leone') throw new Error('Approval/content mismatch');
+      || job.approval?.version !== job.version || job.approval?.by !== identity) throw new Error('Approval/content mismatch');
   const expected = createHash('sha256').update(`${job.item_id}:${job.version}:${job.content_digest}`).digest('hex');
   if (job.id !== expected) throw new Error('Publication identity mismatch');
   const date = job.approval.at?.slice(0, 10);
   if (!/^\d{4}-\d{2}-\d{2}T/.test(job.approval.at) || date > new Date().toISOString().slice(0, 10)) throw new Error('Invalid approval date');
   post.published = true;
   post.publishedAt = date;
-  post.approval = {by: 'Mario Leone', at: date, digest: contentDigest(post)};
+  post.approval = {by: identity, at: date, digest: contentDigest(post)};
   validatePost(post);
   return {post, path: `company/blog/${post.slug}.json`, document_digest: digest(post),
     urls: {it: `https://leoneconsulting.dev/blog/${post.slug}/`, en: `https://leoneconsulting.dev/en/blog/${post.slug}/`}};
@@ -99,7 +123,7 @@ export async function submit(job, api = github, reconcileOnly = false) {
     return {status: 'conflict', error: 'Lo slug esiste con contenuto diverso: nessuna sovrascrittura.'};
   }
   await branchRules(api); // Respect protections even when the PAT account is an administrator.
-  const body = {branch: 'main', message: `publish(blog): ${prepared.post.slug}\n\nEditorial-Publication: ${job.id}\nApproved-Version: ${job.version}\nAgent-Session: editorial-publisher-${job.id}`,
+  const body = {branch: 'main', message: commitMessage('publish', prepared.post.slug, job),
     content: Buffer.from(JSON.stringify(prepared.post, null, 2) + '\n').toString('base64'),
     ...(existing ? {sha: existing.sha} : {})};
   let result;
@@ -107,6 +131,44 @@ export async function submit(job, api = github, reconcileOnly = false) {
   catch {return {status: 'unknown', error: 'Esito GitHub incerto: riconciliazione senza reinvio.'};}
   if (!/^[a-f0-9]{40}$/.test(result.commit?.sha ?? '')) return {status: 'unknown', error: 'Ricevuta commit non valida: riconciliazione richiesta.'};
   return {...prepared, post: undefined, status: 'submitted', commit_sha: result.commit.sha, reused: false};
+}
+
+// Retraction is the safety exit for any published article: it restores exactly
+// one article file to a re-publishable draft state with a compare-and-swap on
+// the remote blob SHA and the same write perimeter as the publisher.
+export async function retract(job, api = github, reconcileOnly = false) {
+  if (!job || job.authorization !== 'retract' || typeof job.item_id !== 'string' || !job.item_id
+      || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(job.slug ?? '') || !/^[a-f0-9]{64}$/.test(job.document_digest ?? '')
+      || !/^[a-f0-9]{64}$/.test(job.id ?? '')
+      || (job.mandate !== undefined && !validMandate(job.mandate))) throw new Error('Invalid retraction authority');
+  const expected = createHash('sha256').update(`${job.item_id}:retract:${job.document_digest}`).digest('hex');
+  if (job.id !== expected) throw new Error('Retraction identity mismatch');
+  const path = `company/blog/${job.slug}.json`;
+  const existing = await currentFile(path, api);
+  if (!existing) return {status: 'conflict', error: 'Articolo assente sul remoto: nessuna scrittura.'};
+  let remote;
+  try {remote = structuredClone(validatePost(existing.post));}
+  catch {return {status: 'conflict', error: 'Articolo remoto non conforme: nessuna scrittura.'};}
+  const draft = {...structuredClone(remote), published: false, publishedAt: null, approval: null};
+  validatePost(draft);
+  if (digest(draft) === digest(remote)) {
+    // Already a re-publishable draft: idempotent completion without another write.
+    const commits = await api(`${REPO}/commits?sha=main&path=${encodeURIComponent(path)}&per_page=1`);
+    if (!commits[0]?.sha || !/^[a-f0-9]{40}$/.test(commits[0].sha)) throw new Error('Article commit not found');
+    return {status: 'submitted', commit_sha: commits[0].sha, document_digest: digest(draft), slug: job.slug, path, reused: true};
+  }
+  if (digest(remote) !== job.document_digest) {
+    return {status: 'conflict', error: 'Lo slug contiene un contenuto diverso da quello registrato: nessuna sovrascrittura.'};
+  }
+  if (reconcileOnly) return {status: 'unknown', error: 'Ritiro non confermato: nessun nuovo commit eseguito.'};
+  await branchRules(api); // Same branch protections and write perimeter as the publisher.
+  const body = {branch: 'main', message: commitMessage('retract', job.slug, job), sha: existing.sha,
+    content: Buffer.from(JSON.stringify(draft, null, 2) + '\n').toString('base64')};
+  let result;
+  try {result = await api(`${REPO}/contents/${path}`, {method: 'PUT', body});}
+  catch {return {status: 'unknown', error: 'Esito GitHub incerto: riconciliazione senza reinvio.'};}
+  if (!/^[a-f0-9]{40}$/.test(result.commit?.sha ?? '')) return {status: 'unknown', error: 'Ricevuta commit non valida: riconciliazione richiesta.'};
+  return {status: 'submitted', commit_sha: result.commit.sha, document_digest: digest(draft), slug: job.slug, path, reused: false};
 }
 
 export async function inspect(job, api = github) {
@@ -160,7 +222,8 @@ async function main() {
       : command === 'preflight' ? (runtimeAuthority(), await preflight())
       : command === 'access-check' ? await preflight()
       : command === 'submit' ? await submit(job)
-      : command === 'reconcile' ? await submit(job, github, true)
+      : command === 'reconcile' ? (job.authorization === 'retract' ? await retract(job, github, true) : await submit(job, github, true))
+      : command === 'retract' ? await retract(job)
       : command === 'inspect' ? await inspect(job)
       : (() => {throw new Error('Unknown publisher command');})();
     console.log(JSON.stringify(result));
