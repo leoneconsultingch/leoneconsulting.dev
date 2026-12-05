@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-05",
+    "digest": "3b1a56d2247fd1ec04bd73e1126928cbed7f1366998907847fa27c9e87e8682a"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-05",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What the source describes",
+        "it": "Cosa presenta la fonte"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Hugging Face presents Qwen4-35B-A3B, developed by Alibaba’s Qwen team. The source describes a multimodal model that accepts text, images and video and produces text, with a stated one-million-token context window and an Apache 2.0 licence.",
+          "The article identifies model versions in several formats and support from tools including llama.cpp. These features describe technical options; on their own, they do not establish that a particular installation or business process will perform as intended."
+        ],
+        "it": [
+          "Hugging Face presenta Qwen4-35B-A3B, sviluppato dal team Qwen di Alibaba. La fonte descrive un modello multimodale che accetta testo, immagini e video e produce testo, con una finestra di contesto dichiarata di un milione di token e licenza Apache 2.0.",
+          "L’articolo segnala versioni del modello in diversi formati e supporto da parte di strumenti tra cui llama.cpp. Queste caratteristiche descrivono possibilità tecniche: da sole non dimostrano che una particolare installazione o un processo aziendale funzioneranno come desiderato."
+        ]
+      },
+      "sourceIds": [
+        "qwen4"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Define a focused use case",
+        "it": "Un caso d’uso da delimitare"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "An SME could evaluate the model on a focused document task: for example, suggesting a summary of internal procedures or identifying fields to check in incoming documents. The output would remain a suggestion for review, not an automatic instruction to change records or communicate with third parties.",
+          "Before testing, select representative documents, including incomplete cases, difficult scans and contradictory content. For each document, someone familiar with the process can prepare a reference answer and define which errors make a suggestion unusable. The ability to accept images does not, by itself, guarantee accurate reading of every scan."
+        ],
+        "it": [
+          "Una PMI potrebbe valutare il modello su un’attività documentale circoscritta: per esempio, proporre una sintesi di procedure interne oppure individuare campi da verificare in documenti ricevuti. L’output resterebbe una proposta da controllare, non un’istruzione automatica a modificare archivi o comunicare con terzi.",
+          "Prima della prova conviene scegliere documenti rappresentativi, compresi casi incompleti, scansioni difficili e contenuti contraddittori. Per ogni documento, chi conosce il processo può preparare una risposta di riferimento e stabilire quali errori rendono la proposta inutilizzabile. La capacità di accettare immagini non garantisce, da sola, la corretta lettura di ogni scansione."
+        ]
+      },
+      "sourceIds": [
+        "qwen4"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Check integration and oversight",
+        "it": "Verificare integrazione e controllo"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Local execution is an option to assess against the resources actually available and the chosen format. Test response times, handling of long documents and behaviour when the system cannot find enough information. The stated context window is not a guarantee of accuracy across lengthy documents.",
+          "To integrate the model into daily work, define who may start a request, which documents are allowed, where the suggestion appears and who approves it. Keeping a link to the document passages used for an answer can help the reviewer check the information without relying on the summary alone."
+        ],
+        "it": [
+          "L’esecuzione locale è un’opzione da verificare rispetto alle risorse effettivamente disponibili e al formato scelto. Occorre provare tempi di risposta, gestione di documenti lunghi e comportamento quando il sistema non trova informazioni sufficienti. La finestra di contesto dichiarata non equivale a una garanzia di accuratezza su documenti estesi.",
+          "Per integrare il modello nel lavoro quotidiano, definiamo chi può avviare la richiesta, quali documenti sono ammessi, dove compare la proposta e chi la approva. È utile conservare un collegamento ai passaggi del documento utilizzati per la risposta, così che il revisore possa controllare le informazioni senza affidarsi soltanto alla sintesi."
+        ]
+      },
+      "sourceIds": [
+        "qwen4"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Decide after a trial",
+        "it": "Decidere dopo una prova"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Compare answers with the reference set and record errors, omissions, reviewer interventions and total time. Compare the trial with the current procedure too: a readable answer may still need enough correction to make it impractical.",
+          "If the trial is convincing, expand the cases gradually while keeping responsibilities and checks clear. If recurring errors appear, narrow the task or revise the workflow before connecting it to other systems. No operational improvement should be assumed before it is verified."
+        ],
+        "it": [
+          "Confrontiamo le risposte con quelle di riferimento e registriamo errori, omissioni, interventi del revisore e tempo complessivo. Il confronto va fatto anche con il procedimento attuale: un risultato leggibile può comunque richiedere correzioni tali da non essere utile.",
+          "Se la prova è convincente, il passo successivo è ampliare gradualmente i casi, mantenendo responsabilità e controlli chiari. Se emergono errori ricorrenti, si può restringere il compito o rivedere il flusso prima di collegarlo ad altri sistemi. Nessun miglioramento operativo è presunto prima della verifica."
+        ]
+      },
+      "sourceIds": [
+        "qwen4"
+      ]
+    }
+  ],
+  "slug": "qwen4-modelli-locali-documenti-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-05",
+      "id": "qwen4",
+      "publishedAt": "2026-12-04",
+      "publisher": "Hugging Face",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4"
+    }
+  ],
+  "summary": {
+    "en": "Qwen 4 draws attention to multimodal models that can also be used with local tools. For an SME, the decision starts with representative documents, human review and a comparison with the existing process.",
+    "it": "Qwen 4 riporta l’attenzione sui modelli multimodali utilizzabili anche con strumenti locali. Per una PMI, la scelta parte da documenti rappresentativi, verifiche umane e un confronto con il processo esistente."
+  },
+  "title": {
+    "en": "Qwen 4 and business documents: how to evaluate a local model",
+    "it": "Qwen 4 e documenti aziendali: come valutare un modello locale"
+  },
+  "topic": {
+    "en": "Document AI and local models",
+    "it": "AI documentale e modelli locali"
+  },
+  "updatedAt": "2026-12-05"
+}
