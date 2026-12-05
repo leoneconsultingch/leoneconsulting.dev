@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "name": "Mario Leone",
   "role": {
     "it": "AI & Data Engineer · Data Scientist — Leone Consulting",
@@ -64,6 +64,7 @@
         "PyTorch, TensorFlow, scikit-learn, Hugging Face",
         "Deep Learning, Reinforcement Learning",
         "LLM integration, agentic tooling (LangChain, LangGraph), MCP",
+        "LLM observability (self-hosted Langfuse), token/cost tracking",
         "RAG, hybrid search, OCR pipelines",
         "Digital libraries & LLM knowledge management",
         "Financial ML"

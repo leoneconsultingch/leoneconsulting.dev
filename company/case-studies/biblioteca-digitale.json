@@ -1,0 +1,92 @@
+{
+  "slug": "biblioteca-digitale",
+  "title": "Biblioteca digitale LLM — catalogo tassonomico e RAG ibrido locale",
+  "client": "Interno (Leone Consulting)",
+  "sector": "Knowledge Management",
+  "published": false,
+
+  "problem": {
+    "description": "Una collezione crescente di prompt LLM, wiki e documenti tecnici cresce senza organizzazione: nessuna classificazione stabile, nessun versionamento delle schede, nessun modo per verificare che un prompt continui a funzionare dopo una modifica. La conoscenza è presente ma non ritrovabile né affidabile nel tempo.",
+    "painPoints": [
+      "Prompt e documenti sparsi, senza classificazione condivisa né versionamento",
+      "Nessun gate automatico: una modifica può degradare un prompt senza che nessuno se ne accorga",
+      "Ricerca incapace di combinare full-text e semantico sulle stesse fonti, con risposte non riconducibili a fonti verificabili"
+    ]
+  },
+
+  "constraints": {
+    "timeline": "Fasi incrementali, dal 2026",
+    "budget": "Interno: strumenti sviluppati in casa, zero costi di licenza",
+    "technical": [
+      "Classificazione stabile e riutilizzabile come base del catalogo (tassonomia UDC)",
+      "Verificabilità: ogni scheda deve superare casi di test deterministici in CI",
+      "Pipeline di curation: bozze raccolte in una inbox separata, mai mischiate al catalogo valido"
+    ],
+    "compliance": [
+      "Fonti e materiali solo propri o autorizzati; risposte ancorate a citazioni verificabili"
+    ]
+  },
+
+  "solution": {
+    "architecture": "Catalogo editoriale in Git: una classificazione canonica (categorie, domini UDC, assi, libri) definita in un file sorgente, schede versionate in YAML organizzate per dominio e operazione, inbox di curation per le bozze non validate e casi di test deterministici per scheda eseguiti in CI come quality gate. Strumenti sviluppati in casa per validare, lintare, renderizzare, valutare ed esportare le schede. Il catalogo è affiancato da un motore di RAG ibrido locale (BM25 full-text + embedding semantico) su wiki e documenti, con fonti citabili.",
+    "keyDecisions": [
+      "Classificazione dichiarativa come fonte di verità: il catalogo è data, non documentazione libera",
+      "Quality gate deterministico in CI: ogni scheda supera i propri casi eval prima del merge",
+      "Separazione curation/pubblicazione: inbox dedicata alle bozze, promozione solo dopo validazione",
+      "RAG ibrido locale (BM25 + embedding) invece della sola ricerca semantica, per citazioni verificabili",
+      "Strumenti sviluppati in casa (validate, lint, render, eval, export) al posto di piattaforme esterne"
+    ],
+    "approach": "Fasi incrementali con qualità verificata a ogni passo: prima la tassonomia e il catalogo, poi gli eval deterministici come gate CI, infine il RAG ibrido per interrogare wiki e documenti con fonti citabili."
+  },
+
+  "results": {
+    "metrics": [
+      {
+        "label": "Schede in catalogo",
+        "value": "[DA COMPLETARE]",
+        "isProxy": false,
+        "description": "Conteggio delle schede validate al momento della pubblicazione"
+      },
+      {
+        "label": "Casi eval eseguiti in CI",
+        "value": "[DA COMPLETARE]",
+        "isProxy": false,
+        "description": "Casi di test deterministici eseguiti come quality gate per ogni scheda"
+      }
+    ],
+    "impact": "Il flusso prompt → classificazione → validazione CI → uso è ripetibile e tracciabile; il RAG ibrido rende la knowledge base interrogabile con risposte ancorate a fonti verificabili. Metriche consolidate: [DA COMPLETARE]."
+  },
+
+  "tech": {
+    "stack": [
+      "YAML + Git",
+      "Python (tooling sviluppato in casa)",
+      "CI quality gate",
+      "BM25",
+      "Embedding semantici"
+    ],
+    "tools": [
+      "Classificazione canonica a domini UDC",
+      "Casi eval deterministici per scheda",
+      "Pipeline di curation (inbox → validazione → catalogo)",
+      "RAG ibrido full-text + semantico"
+    ]
+  },
+
+  "role": [
+    "Design della tassonomia e del modello dati del catalogo",
+    "Sviluppo del tooling (validate, lint, render, eval, export)",
+    "Pipeline eval deterministica come quality gate in CI",
+    "Motore di RAG ibrido locale (BM25 + embedding) su wiki e documenti"
+  ],
+
+  "links": {
+    "screenshots": []
+  },
+
+  "metadata": {
+    "duration": "Fasi incrementali dal 2026",
+    "year": 2026,
+    "language": "it"
+  }
+}
