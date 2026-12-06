@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-06",
+    "digest": "2b3cdbeaef7558d161946c276204e0ee5c36c14d1a40fe1719ee6cff4316e6f8"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-06",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "Google's announcement",
+        "it": "L'annuncio di Google"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "In its November announcement roundup, Google introduces the Gemini 4 Neon, Carbon and Hydrogen models. The provider states that Neon has a one-million-token context window and can process files such as spreadsheets, PDFs and high-resolution images.",
+          "Google says Neon is rolling out through the Gemini API, Google AI Studio, Gemini for Google Workspace and other applications. These statements describe the provider's announced offering; they do not measure reliability on a particular company's documents."
+        ],
+        "it": [
+          "Nel riepilogo degli annunci di novembre, Google presenta i modelli Gemini 4 Neon, Carbon e Hydrogen. Il fornitore indica per Neon una finestra di contesto di un milione di token e la capacità di elaborare file come fogli di calcolo, PDF e immagini ad alta risoluzione.",
+          "Google segnala la distribuzione di Neon tramite Gemini API, Google AI Studio, Gemini per Google Workspace e altre applicazioni. Queste indicazioni descrivono l'offerta annunciata dal fornitore; non misurano l'affidabilità sui documenti di una specifica azienda."
+        ]
+      },
+      "sourceIds": [
+        "google-november"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Choose a process that can be checked",
+        "it": "Scegliere un processo verificabile"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "An SME could start by searching a limited set of company documents, such as approved internal procedures. The first question is not how many files fit in the context, but whether answers contain correct information and whether a person can check them quickly.",
+          "Before the trial, assign an owner, select authorised documents and prepare questions with answers that have already been checked. The sample should include outdated documents, conflicting instructions and questions with no answer: these cases help show when the system should express uncertainty or stop."
+        ],
+        "it": [
+          "Una PMI potrebbe partire dalla ricerca di informazioni in un insieme circoscritto di documenti aziendali, per esempio procedure interne approvate. La domanda iniziale non è quanti file entrano nel contesto, ma se le risposte riportano informazioni corrette e se una persona riesce a verificarle rapidamente.",
+          "Prima della prova conviene individuare un responsabile, selezionare documenti autorizzati e preparare domande con risposte già controllate. Il campione dovrebbe includere documenti datati, indicazioni contraddittorie e domande senza risposta: sono situazioni utili per osservare quando il sistema deve dichiarare incertezza o fermarsi."
+        ]
+      },
+      "sourceIds": [
+        "google-november"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Controls and integration",
+        "it": "Controlli e integrazione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For each answer, the pilot should let the user trace the information to the relevant document and passage. It should also check that people can consult only content they are authorised to access. Answers intended for customers or used in operational decisions should receive human review.",
+          "If the company considers connecting business applications, a read-only starting point can help define who may access which data. Before sending documents to a service, the company should check the applicable terms, data handling and internal permissions. An available API does not remove the need for these checks."
+        ],
+        "it": [
+          "Per ogni risposta, il pilot dovrebbe consentire a chi la usa di risalire al documento e al punto pertinente. Occorre anche verificare che le persone possano consultare soltanto i contenuti per cui hanno autorizzazione. Le risposte destinate a clienti o usate per decisioni operative dovrebbero passare da una revisione umana.",
+          "Se si valuta un collegamento con applicazioni aziendali, è utile iniziare dalla sola lettura e definire chi può accedere a quali dati. Prima di inviare documenti a un servizio, l'azienda dovrebbe verificare condizioni applicabili, gestione dei dati e autorizzazioni interne. La disponibilità di un'API non elimina questi controlli."
+        ]
+      },
+      "sourceIds": [
+        "google-november"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Decide after the trial",
+        "it": "Decidere dopo la prova"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "At the end, the working group can compare answers with the expected results and record errors, missing references, human interventions and total time, including checking. Compare the trial with the method already in use: conventional search may remain suitable for some documents.",
+          "If results do not meet the agreed criteria, the company can narrow the use case or improve the document collection before testing again. Adoption depends on evidence from the actual workflow, not on context-window size alone."
+        ],
+        "it": [
+          "Al termine, il gruppo di lavoro può confrontare le risposte con quelle attese e registrare errori, fonti mancanti, interventi umani e tempo complessivo, inclusa la verifica. È utile confrontare la prova con il metodo già usato: una ricerca tradizionale può restare adeguata per alcuni documenti.",
+          "Se i risultati non soddisfano i criteri concordati, si possono restringere i casi d'uso o correggere la raccolta documentale prima di riprovare. L'adozione dipende dalle evidenze raccolte nel processo concreto, non dalla sola dimensione della finestra di contesto."
+        ]
+      },
+      "sourceIds": [
+        "google-november"
+      ]
+    }
+  ],
+  "slug": "ai-documentale-pilot-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-06",
+      "id": "google-november",
+      "publishedAt": "2026-12-03",
+      "publisher": "Google",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    }
+  ],
+  "summary": {
+    "en": "Google describes new models able to process documents and images. For an SME, their value needs to be tested on real documents, with checks on answers and access permissions.",
+    "it": "Google descrive nuovi modelli capaci di elaborare documenti e immagini. Per una PMI, il valore va verificato su documenti reali, con controlli sulle risposte e sulle autorizzazioni."
+  },
+  "title": {
+    "en": "Document AI: how an SME can evaluate a pilot",
+    "it": "AI documentale: come valutare un pilot per la PMI"
+  },
+  "topic": {
+    "en": "Document AI",
+    "it": "AI documentale"
+  },
+  "updatedAt": "2026-12-06"
+}
