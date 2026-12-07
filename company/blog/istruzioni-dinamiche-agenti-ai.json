@@ -1,0 +1,97 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-07",
+    "digest": "db0f0986d4ceaa030381df363da43927d1bf3a84cec188560f51bcfdf5ac5acb"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-07",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "The announced feature",
+        "it": "La funzione annunciata"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Google has introduced a preview Gemini API feature that lets developers update system instructions and tools during a conversation. According to the provider, updates can be introduced while keeping the cache for earlier parts of the session usable.",
+          "Google says the new instructions have system-level authority and remain active in the conversation. The described tool updates cover functions; they do not include MCP server tools."
+        ],
+        "it": [
+          "Google ha presentato in anteprima una funzione della Gemini API che consente agli sviluppatori di aggiornare istruzioni di sistema e strumenti durante una conversazione. Secondo il fornitore, gli aggiornamenti possono essere introdotti mantenendo utilizzabile la cache delle parti precedenti della sessione.",
+          "Google indica che le nuove istruzioni hanno autorità di sistema e restano attive nella conversazione. Per gli strumenti, l’aggiornamento descritto riguarda le funzioni; non comprende gli strumenti dei server MCP."
+        ]
+      },
+      "sourceIds": [
+        "gemini-api"
+      ]
+    },
+    {
+      "heading": {
+        "en": "A possible use for SMEs",
+        "it": "Un possibile uso per le PMI"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Imagine an assistant helping an office prepare replies to incoming requests. At first, it could be limited to summarising available documents; later, the application could instruct it to prepare a draft for review. The transition between the two activities should be defined by the business process, rather than left to the contents of the documents.",
+          "This distinction helps establish clear responsibilities: who configures instructions, who can start a new stage, and who checks the draft before any submission. A continuous conversation may be convenient, but it does not remove the need to review what the assistant understood and produced."
+        ],
+        "it": [
+          "Immaginiamo un assistente che aiuta un ufficio a preparare risposte a richieste ricevute. All’inizio potrebbe limitarsi a riassumere i documenti disponibili; in una fase successiva, l’applicazione potrebbe indicargli di preparare una bozza per la revisione. Il passaggio tra le due attività dovrebbe essere definito dal processo aziendale, non deciso liberamente dal contenuto dei documenti.",
+          "Questa distinzione aiuta a progettare responsabilità chiare: chi configura le istruzioni, chi può avviare una nuova fase e chi controlla la bozza prima dell’eventuale invio. Una conversazione continua può essere comoda, ma non elimina la necessità di verificare ciò che l’assistente ha compreso e prodotto."
+        ]
+      },
+      "sourceIds": [
+        "gemini-api"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Checks before a pilot",
+        "it": "Controlli prima di una prova"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an initial pilot, we would choose a focused task, authorised sample documents and a person responsible for review. We would define which instructions may change, which functions should be available at each stage, and what happens when information is missing. Actions with external effects need an explicit decision within the process.",
+          "We would also test conflicting later instructions, unexpected requests and documents containing directions addressed to the assistant. The aim is to observe whether the solution respects the intended boundaries and makes its decisions traceable. Before adoption, the feature’s current availability and conditions should be checked; Google describes it as a preview."
+        ],
+        "it": [
+          "Per una prima prova sceglieremmo un’attività circoscritta, con documenti di esempio autorizzati e una persona responsabile della verifica. Definiremmo quali istruzioni possono cambiare, quali funzioni devono essere disponibili in ciascuna fase e cosa accade quando manca un’informazione. Le azioni che producono effetti esterni richiedono una decisione esplicita nel processo.",
+          "Testeremmo anche istruzioni successive incoerenti, richieste inattese e documenti che contengono indicazioni rivolte all’assistente. L’obiettivo è osservare se la soluzione mantiene i confini previsti e permette di ricostruire le scelte fatte. Prima dell’adozione, occorre inoltre verificare disponibilità e condizioni aggiornate della funzione, che Google presenta come anteprima."
+        ]
+      },
+      "sourceIds": [
+        "gemini-api"
+      ]
+    }
+  ],
+  "slug": "istruzioni-dinamiche-agenti-ai",
+  "sources": [
+    {
+      "checkedAt": "2026-12-07",
+      "id": "gemini-api",
+      "publishedAt": "2026-12-03",
+      "publisher": "Google",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    }
+  ],
+  "summary": {
+    "en": "Google has announced a preview Gemini API feature for updating instructions and tools during a session. For an SME, it is an opportunity to design clearer transitions between assistance, review and human intervention.",
+    "it": "Google ha annunciato in anteprima una funzione della Gemini API per aggiornare istruzioni e strumenti durante una sessione. Per una PMI, è un’occasione per progettare meglio i passaggi tra assistenza, verifica e intervento umano."
+  },
+  "title": {
+    "en": "AI agents: how to update instructions during a conversation",
+    "it": "Agenti AI: come aggiornare le istruzioni durante una conversazione"
+  },
+  "topic": {
+    "en": "AI automation and integration",
+    "it": "Automazione e integrazione AI"
+  },
+  "updatedAt": "2026-12-07"
+}
