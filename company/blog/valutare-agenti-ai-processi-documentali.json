@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-08",
+    "digest": "2ed62599fee30f1f83b991e0ce9376057be4946cd6428f36d0a199724ab3de37"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-08",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "The announcement",
+        "it": "La novità"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Google and Kaggle have announced a free five-day course on evaluating AI agents, scheduled for January 25–29, 2027. Google says it is intended for developers and engineers who have already built an agent and want to create rigorous, repeatable evaluations.",
+          "According to Google, the course is independent of the model, framework and technology stack. Each day combines written material, a podcast, a practical exercise, a case study and a livestream."
+        ],
+        "it": [
+          "Google e Kaggle hanno annunciato un corso gratuito di cinque giorni sulla valutazione degli agenti AI, previsto dal 25 al 29 gennaio 2027. Google lo rivolge a sviluppatori e ingegneri che hanno già realizzato un agente e vogliono costruire valutazioni rigorose e ripetibili.",
+          "Secondo Google, il percorso è indipendente da modello, framework e stack tecnologico. Ogni giornata combina materiale scritto, podcast, esercitazione pratica, caso di studio e diretta."
+        ]
+      },
+      "sourceIds": [
+        "google-evaluation"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Start with a task that can be checked",
+        "it": "Partire da un compito verificabile"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an SME, a document agent can be evaluated on a bounded task: read a request, identify selected fields and prepare a draft for a business system. Before testing, someone familiar with the process should define what information to find, which sources to use and when the agent must stop and ask for clarification.",
+          "A set of examples can include complete documents, missing fields, different formats and conflicting information. Each case needs an expected answer or a checking criterion prepared and reviewed by a knowledgeable person. The evaluation then addresses the actual work, not just the fluency of the generated text."
+        ],
+        "it": [
+          "Per una PMI, un agente documentale può essere valutato su un compito delimitato: leggere una richiesta, individuare alcuni campi e preparare una bozza per un gestionale. Prima della prova, chi conosce il processo dovrebbe stabilire quali informazioni cercare, quali fonti usare e quando l’agente deve fermarsi e chiedere chiarimenti.",
+          "Un insieme di esempi può includere documenti completi, campi mancanti, formati differenti e informazioni contraddittorie. Per ogni caso serve una risposta attesa o un criterio di verifica, preparato e controllato da una persona competente. In questo modo la valutazione riguarda il lavoro concreto, non soltanto la fluidità del testo generato."
+        ]
+      },
+      "sourceIds": [
+        "google-evaluation"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Measure errors and integrations too",
+        "it": "Misurare anche errori e integrazioni"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "The test should distinguish correct fields from incorrect or invented ones and record cases requiring human intervention. It is also useful to check whether the draft retains a reference to the source document and whether information reaches the fields expected by the integration.",
+          "Running the same cases more than once helps reveal variation in responses. Difficult cases can be reviewed with the people who perform the work, adding examples when new failure patterns emerge. During the pilot, changes to data and submissions can remain subject to human confirmation."
+        ],
+        "it": [
+          "La prova dovrebbe distinguere i campi corretti da quelli errati o inventati e registrare i casi che richiedono intervento umano. È utile controllare anche se la bozza conserva il riferimento al documento di partenza e se le informazioni arrivano nei campi previsti dall’integrazione.",
+          "Eseguire più volte gli stessi casi aiuta a osservare variazioni nelle risposte. I casi difficili possono essere rivisti con chi svolge il lavoro quotidiano, aggiungendo esempi quando emergono nuove modalità di errore. Durante il pilot, le modifiche ai dati e gli invii possono restare soggetti a conferma umana."
+        ]
+      },
+      "sourceIds": [
+        "google-evaluation"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Decide after the test",
+        "it": "Decidere dopo la prova"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Before expanding use, compare draft quality, required corrections and total time with the current process. The same cases can help compare configurations or models while keeping the evaluation criteria consistent.",
+          "The decision depends on observed results and on the consequences of errors in that workflow. The announced course is a training opportunity; it does not establish that an agent is suitable for a particular company. Evaluation should be repeated when documents, integrations or operating practices change."
+        ],
+        "it": [
+          "Prima di estendere l’uso, conviene confrontare qualità delle bozze, correzioni necessarie e tempo complessivo con il processo attuale. Gli stessi casi possono aiutare a confrontare configurazioni o modelli diversi, mantenendo criteri di valutazione coerenti.",
+          "La decisione dipende dai risultati osservati e dalla gravità degli errori per quel processo. Il corso annunciato offre un’occasione di formazione; non dimostra che un agente sia adatto a una specifica azienda. La verifica va ripetuta quando cambiano documenti, integrazioni o modalità operative."
+        ]
+      },
+      "sourceIds": [
+        "google-evaluation"
+      ]
+    }
+  ],
+  "slug": "valutare-agenti-ai-processi-documentali",
+  "sources": [
+    {
+      "checkedAt": "2026-12-08",
+      "id": "google-evaluation",
+      "publishedAt": "2026-12-07",
+      "publisher": "Google",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    }
+  ],
+  "summary": {
+    "en": "Google and Kaggle have announced a course on evaluating AI agents. For an SME, it is an opportunity to define repeatable tests using its own documents and integrations.",
+    "it": "Google e Kaggle annunciano un corso dedicato alla valutazione degli agenti AI. Per una PMI, è l’occasione per definire prove ripetibili sui propri documenti e sulle integrazioni coinvolte."
+  },
+  "title": {
+    "en": "AI agents in document workflows: how to design a useful evaluation",
+    "it": "Agenti AI nei processi documentali: come progettare una valutazione utile"
+  },
+  "topic": {
+    "en": "Document AI and automation",
+    "it": "AI documentale e automazione"
+  },
+  "updatedAt": "2026-12-08"
+}
