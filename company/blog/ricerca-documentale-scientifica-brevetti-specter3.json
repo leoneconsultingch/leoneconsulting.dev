@@ -1,0 +1,115 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-09",
+    "digest": "83fb0537a9d79c9a87bccb4fcb22b9ddbe6269b151c6ecc4d20e6a9556feb53a"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-09",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What the source presents",
+        "it": "Che cosa presenta la fonte"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Ai2 presents SPECTER3, a family of four embedding models for searching scientific papers and patents, together with data and evaluation code. Embeddings represent text as vectors that can be compared. The source describes models of different sizes and a reading capacity of up to 32,000 tokens."
+        ],
+        "it": [
+          "Ai2 presenta SPECTER3, una famiglia di quattro modelli di embedding per la ricerca tra pubblicazioni scientifiche e brevetti, insieme a dati e codice per la valutazione. Gli embedding rappresentano i testi come vettori confrontabili. La fonte indica modelli di dimensioni diverse e una capacità di lettura fino a 32.000 token."
+        ]
+      },
+      "sourceIds": [
+        "specter3"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Where an SME might use it",
+        "it": "Dove potrebbe servire a una PMI"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For a business engaged in research and development, finding relevant material can be the first step before examining a technology or preparing a patent search. Meaning-based search can complement keyword search when the same idea is described using different terms.",
+          "The model does not replace reading the documents or applying expert judgment. A match suggested by the system is a lead to check: its content, context and relevance to the question need review. Patent assessments also require appropriate professional expertise."
+        ],
+        "it": [
+          "Per un’impresa che svolge ricerca e sviluppo, trovare materiale pertinente può essere il primo passaggio prima di esaminare una tecnologia o preparare una ricerca sui brevetti. Una ricerca basata sul significato può affiancare quella per parole chiave quando la stessa idea è descritta con termini diversi.",
+          "Il modello non sostituisce la lettura dei documenti né il giudizio di un esperto. Una corrispondenza proposta dal sistema è un indizio da controllare: occorre verificare contenuto, contesto e rilevanza rispetto alla domanda. Per le valutazioni brevettuali servono inoltre le competenze professionali appropriate."
+        ]
+      },
+      "sourceIds": [
+        "specter3"
+      ]
+    },
+    {
+      "heading": {
+        "en": "A pilot built around real questions",
+        "it": "Un pilot con domande reali"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "An initial test can use a limited set of papers and patents and questions written by the people who will use the search. For each question, a reviewer can identify some relevant documents in advance and note documents that should not appear among the leading results.",
+          "The comparison should include the company’s existing approach, such as keyword search. Alongside the documents found, reviewers should examine missed material, the time needed for checking and cases where rephrasing a question changes the results. The sample should also cover difficult or ambiguous requests."
+        ],
+        "it": [
+          "Una prova iniziale può partire da un insieme circoscritto di pubblicazioni e brevetti e da domande formulate dalle persone che useranno la ricerca. Per ogni domanda, un revisore può individuare in anticipo alcuni documenti pertinenti e annotare quelli che non dovrebbero comparire tra i primi risultati.",
+          "Il confronto dovrebbe includere il metodo già usato dall’azienda, per esempio la ricerca per parole chiave. Oltre ai documenti trovati, conviene osservare quelli mancati, il tempo necessario alla verifica e i casi in cui una formulazione diversa della domanda cambia i risultati. Il campione va scelto in modo da coprire anche richieste difficili o ambigue."
+        ]
+      },
+      "sourceIds": [
+        "specter3"
+      ]
+    },
+    {
+      "heading": {
+        "en": "From testing to integration",
+        "it": "Dalla prova all’integrazione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Before connecting search to a document assistant, the business should decide which collections to include, who may access them and how to show the link to the original document. If the assistant produces an answer, reviewers should be able to trace its sources and distinguish the source material from the generated summary.",
+          "Choosing among models of different sizes requires tests in the intended setting, including available resources and usage terms. Only after the pilot can the business decide whether result quality and review effort justify integrating the search into its process."
+        ],
+        "it": [
+          "Prima di collegare la ricerca a un assistente documentale, è utile decidere quali raccolte includere, chi può consultarle e come presentare il collegamento al documento originale. Se l’assistente produce una risposta, il revisore deve poter risalire alle fonti e distinguere ciò che trova nei testi dalla sintesi generata.",
+          "La scelta tra modelli di dimensioni diverse richiede prove nel contesto previsto, comprese disponibilità delle risorse e condizioni d’uso. Solo dopo il pilot l’impresa può stabilire se la qualità dei risultati e il lavoro di revisione giustificano l’integrazione nel processo."
+        ]
+      },
+      "sourceIds": [
+        "specter3"
+      ]
+    }
+  ],
+  "slug": "ricerca-documentale-scientifica-brevetti-specter3",
+  "sources": [
+    {
+      "checkedAt": "2026-12-09",
+      "id": "specter3",
+      "publishedAt": "2026-12-08",
+      "publisher": "Hugging Face",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3"
+    }
+  ],
+  "summary": {
+    "en": "SPECTER3 introduces models designed to search scientific papers and patents. For an SME managing technical documents, the opportunity is to test whether meaning-based search helps find relevant evidence, using human review and realistic test cases.",
+    "it": "SPECTER3 propone modelli dedicati alla ricerca di pubblicazioni scientifiche e brevetti. Per una PMI che gestisce documentazione tecnica, l’interesse sta nel verificare se una ricerca per significato aiuta a trovare evidenze pertinenti, con controlli umani e casi di prova realistici."
+  },
+  "title": {
+    "en": "Searching patents and papers: how to evaluate a specialized model",
+    "it": "Ricerca tra brevetti e pubblicazioni: come valutare un modello specializzato"
+  },
+  "topic": {
+    "en": "Document AI",
+    "it": "AI documentale"
+  },
+  "updatedAt": "2026-12-09"
+}
