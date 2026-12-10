@@ -1,0 +1,128 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-10",
+    "digest": "4aa0d60bb7992da383f6c5c1f2e53528400efb761b6a566a1e2500a7556720d4"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-10",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "Two experiments, different controls",
+        "it": "Due esperimenti, controlli diversi"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Dharma-AI describes a prototype developed during a hackathon to handle AI requests containing business information. The team reports training and quantizing models, running several models at once and testing update loops on a single machine. It also discusses the work’s limitations: this is an experiment, not a guarantee for other settings.",
+          "In the described prototype, requests are classified by confidentiality. The authors say that if certain protective components or the local model are unavailable, the workflow stops rather than silently switching to the cloud. In a separate project, Google describes Policy Compass, an early-stage research assistant for public policymakers that uses public data, traceable sources and human decisions."
+        ],
+        "it": [
+          "Dharma-AI descrive un prototipo sviluppato durante un hackathon per gestire richieste AI contenenti informazioni aziendali. Il gruppo riferisce di aver addestrato e quantizzato modelli, eseguito più modelli contemporaneamente e sperimentato cicli di aggiornamento su una singola macchina. Presenta anche i limiti del lavoro: si tratta di un esperimento, non di una garanzia per altri contesti.",
+          "Nel prototipo descritto, le richieste vengono classificate per riservatezza. Secondo gli autori, se alcuni componenti di protezione o il modello locale non sono disponibili, il flusso si interrompe invece di passare silenziosamente al cloud. In un progetto distinto, Google descrive Policy Compass, assistente di ricerca ancora iniziale per decisori pubblici: prevede dati pubblici, fonti tracciabili e decisioni affidate alle persone."
+        ]
+      },
+      "sourceIds": [
+        "dharma",
+        "policy-compass"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Start with documents and decisions",
+        "it": "Partire dai documenti e dalle decisioni"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an SME, a pilot could extract deadlines and obligations from a limited set of authorized contracts. Before choosing a model, identify who may access the documents, which fields are needed and which information must stay within the company’s boundaries. Commercial clauses and technical content may also need protection, regardless of whether personal data is present.",
+          "Classification should follow the actual task: one document may require an internal summary, while another may be suitable for an external service only after review. Keeping a link between each answer and its original passage lets the person handling the document check context, omissions and interpretation."
+        ],
+        "it": [
+          "Per una PMI, un pilot potrebbe riguardare l’estrazione di scadenze e obblighi da un insieme limitato di contratti autorizzati. Prima di scegliere un modello, conviene identificare chi può consultare i documenti, quali campi servono e quali informazioni non devono lasciare il perimetro aziendale. Anche clausole commerciali e contenuti tecnici possono richiedere protezione, indipendentemente dalla presenza di dati personali.",
+          "La classificazione dovrebbe seguire l’uso concreto: un documento può richiedere una sintesi interna, mentre un altro può essere adatto a un servizio esterno solo dopo una verifica. È utile conservare il collegamento tra ogni risposta e il passaggio originale, così chi lavora sul documento può controllare contesto, omissioni e interpretazioni."
+        ]
+      },
+      "sourceIds": [
+        "dharma",
+        "policy-compass"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Design for failure cases",
+        "it": "Progettare i casi di errore"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Before testing, decide what happens when classification is uncertain, a document is incomplete or a component does not respond. For confidential content, a stop with a clear message and human review is one option to assess. Any switch to an external service should follow explicit rules rather than happen without the user’s knowledge.",
+          "The test sample should include documents with tables, attachments and ambiguous wording, as well as cases where the requested information is absent. Check whether the system reports that absence instead of completing a plausible but unverified answer. Responsible staff remain in charge of approving conclusions and any subsequent actions."
+        ],
+        "it": [
+          "Prima della prova, suggeriamo di stabilire cosa accade quando la classificazione è incerta, il documento è incompleto o un componente non risponde. Un arresto con messaggio chiaro e revisione umana è una scelta da valutare per i contenuti riservati. Il passaggio a un servizio esterno dovrebbe seguire regole esplicite, anziché avvenire senza che l’utente lo sappia.",
+          "Nel campione di prova includeremmo documenti con tabelle, allegati e formulazioni ambigue, oltre a casi privi dell’informazione richiesta. Controlleremmo se il sistema segnala l’assenza anziché completare una risposta plausibile ma non verificata. Le persone responsabili restano incaricate di approvare le conclusioni e le eventuali azioni successive."
+        ]
+      },
+      "sourceIds": [
+        "dharma",
+        "policy-compass"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Evaluate the pilot before integration",
+        "it": "Valutare il pilot prima dell’integrazione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "To decide whether to continue, compare answers with a human review of the same sample: correct fields, errors, missing information, traceable sources and interventions needed. Record the total time for preparation and checking, not just the time the model takes to respond.",
+          "Only after that review does it make sense to assess integration with business tools, defining access, responsibilities and error handling. The published experiment helps frame the questions; reliability, required resources and practical value must be established for the SME’s own workflow."
+        ],
+        "it": [
+          "Per decidere se proseguire, confronteremmo le risposte con una revisione umana dello stesso campione: campi corretti, errori, informazioni mancanti, fonti rintracciabili e interventi necessari. Registreremmo anche il tempo complessivo di preparazione e controllo, non soltanto quello impiegato dal modello a rispondere.",
+          "Solo dopo questa verifica avrebbe senso valutare l’integrazione con gli strumenti aziendali, definendo accessi, responsabilità e modalità di gestione degli errori. I risultati dell’esperimento pubblicato aiutano a formulare domande; affidabilità, risorse necessarie e convenienza vanno accertate nel processo specifico della PMI."
+        ]
+      },
+      "sourceIds": [
+        "dharma"
+      ]
+    }
+  ],
+  "slug": "modelli-locali-documenti-confidenziali",
+  "sources": [
+    {
+      "checkedAt": "2026-12-10",
+      "id": "dharma",
+      "publishedAt": "2026-12-09",
+      "publisher": "Hugging Face",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    },
+    {
+      "checkedAt": "2026-12-10",
+      "id": "policy-compass",
+      "publishedAt": "2026-12-09",
+      "publisher": "Google",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+    }
+  ],
+  "summary": {
+    "en": "An experiment presented by Dharma-AI shows an approach to document classification and local models. For an SME, the starting point is to define which information may be processed outside the company and test the controls on real cases.",
+    "it": "Un esperimento presentato da Dharma-AI mostra un approccio alla classificazione dei documenti e all’uso di modelli locali. Per una PMI, il punto di partenza è definire quali informazioni possono essere trattate fuori dall’azienda e verificare i controlli su casi reali."
+  },
+  "title": {
+    "en": "Document AI and local models: deciding which data can leave",
+    "it": "AI documentale e modelli locali: come decidere quali dati possono uscire"
+  },
+  "topic": {
+    "en": "Document AI and local models",
+    "it": "AI documentale e modelli locali"
+  },
+  "updatedAt": "2026-12-10"
+}
