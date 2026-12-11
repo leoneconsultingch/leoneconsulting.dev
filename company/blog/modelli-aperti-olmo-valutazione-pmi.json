@@ -1,0 +1,97 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-11",
+    "digest": "48413b489a68ceaf38c88a78d4f0c6c6eb38bdf287198db55832ab457b9376c2"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-11",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What the announcement says",
+        "it": "Cosa racconta l'annuncio"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Ai2 describes its work with Google Cloud on the next Olmo model in an article on Hugging Face. The article says earlier Olmo releases included model weights, training data and training code. The new model uses an architecture that activates only some parameters for each token; post-training was still underway when the article appeared.",
+          "Ai2 reports preliminary evaluation results comparable to or better than Olmo 3 32B, with less computing used for training. These are the authors' claims about training and their own evaluations: they do not establish performance on business documents or demonstrate that the model is ready for local deployment."
+        ],
+        "it": [
+          "Ai2 descrive su Hugging Face il lavoro con Google Cloud sul prossimo modello Olmo. Secondo l'articolo, le precedenti versioni Olmo hanno incluso pesi, dati e codice di addestramento. Il nuovo modello usa un'architettura che attiva solo parte dei parametri per ogni token; al momento dell'articolo, il post-addestramento era ancora in corso.",
+          "Ai2 riporta valutazioni preliminari comparabili o migliori rispetto a Olmo 3 32B, con minore capacità di calcolo impiegata nell'addestramento. Sono risultati dichiarati dagli autori, relativi all'addestramento e alle loro valutazioni: non descrivono le prestazioni su documenti aziendali né dimostrano che il modello sia pronto per un uso locale."
+        ]
+      },
+      "sourceIds": [
+        "olmo"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Openness and local deployment are separate decisions",
+        "it": "Apertura e uso locale sono decisioni distinte"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an SME, access to open components can make it easier to examine a model and assess whether it can be adapted. The word “open” alone, however, does not decide where it should run or which documents should be entrusted to it. Before choosing, check the licence, actual availability of the version under consideration and the terms for the required components.",
+          "A document AI project should begin with a bounded task: for example, extracting fields from a set of test forms. Include complete, incomplete and difficult examples, with reference answers prepared by people who know the workflow. Then compare the model with the current method and any alternatives suitable for the same task."
+        ],
+        "it": [
+          "Per una PMI, la disponibilità di elementi aperti può rendere più facile esaminare un modello e valutarne l'adattamento. Non basta però il termine «aperto» per decidere dove eseguirlo o quali documenti affidargli. Prima di scegliere, occorre verificare licenza, disponibilità effettiva della versione considerata e condizioni d'uso dei componenti necessari.",
+          "Un progetto documentale dovrebbe partire da un compito delimitato: per esempio estrarre campi da un insieme di moduli di prova. Servono esempi completi, incompleti e difficili, con risposte di riferimento preparate da chi conosce il processo. Il modello va poi confrontato con il metodo attuale e con eventuali alternative adatte allo stesso compito."
+        ]
+      },
+      "sourceIds": [
+        "olmo"
+      ]
+    },
+    {
+      "heading": {
+        "en": "From testing to an operational decision",
+        "it": "Dal test alla scelta operativa"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For the pilot, we suggest measuring correct fields, omissions, errors and the time needed for human review. Define when output must stop for a check: a missing or ambiguous field should not automatically become a confirmed value in another system.",
+          "If local deployment is under consideration, assess resource requirements, maintenance, updates and integration capabilities in the actual environment. Running locally does not by itself guarantee quality or data protection: access, retention and checks remain design decisions. The choice depends on test results and the model's actual availability, which should be checked again before adoption."
+        ],
+        "it": [
+          "Nel pilot suggeriamo di misurare campi corretti, omissioni, errori e tempo necessario alla revisione umana. Vanno anche definiti i casi in cui l'output deve fermarsi per un controllo: un campo mancante o ambiguo non dovrebbe diventare automaticamente un dato certo in un altro sistema.",
+          "Se si valuta un'installazione locale, bisogna verificare risorse richieste, manutenzione, aggiornamenti e capacità di integrazione nell'ambiente reale. L'esecuzione locale, da sola, non garantisce qualità o protezione dei dati: accessi, conservazione e verifiche restano scelte progettuali. La decisione dipende dai risultati del test e dalla disponibilità effettiva del modello, da ricontrollare prima dell'adozione."
+        ]
+      },
+      "sourceIds": [
+        "olmo"
+      ]
+    }
+  ],
+  "slug": "modelli-aperti-olmo-valutazione-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-11",
+      "id": "olmo",
+      "publishedAt": "2026-12-10",
+      "publisher": "Hugging Face",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    }
+  ],
+  "summary": {
+    "en": "The next Olmo model is still in development. For an SME, the announcement is a prompt to distinguish model openness, local deployment and results that need testing on its own documents.",
+    "it": "Il prossimo modello Olmo è ancora in sviluppo. Per una PMI, l'annuncio offre uno spunto per distinguere apertura del modello, utilizzo locale e risultati da verificare sui propri documenti."
+  },
+  "title": {
+    "en": "Open models: what to assess before a document AI project",
+    "it": "Modelli aperti: cosa valutare prima di un progetto documentale"
+  },
+  "topic": {
+    "en": "Open models and document AI",
+    "it": "Modelli aperti e AI documentale"
+  },
+  "updatedAt": "2026-12-11"
+}
