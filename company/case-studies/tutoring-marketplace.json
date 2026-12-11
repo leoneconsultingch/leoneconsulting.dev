@@ -1,0 +1,102 @@
+{
+  "slug": "tutoring-marketplace",
+  "title": "Piattaforma marketplace per tutoring online",
+  "client": "[DA COMPLETARE — rapporto contrattuale da confermare prima della pubblicazione]",
+  "sector": "EdTech",
+  "published": false,
+
+  "problem": {
+    "description": "Una piattaforma di tutoring online deve far incontrare studenti, genitori e tutor: profili, ricerca, prenotazioni, crediti e una stanza di lezione con strumenti collaborativi. L'evoluzione continua — nuove funzionalità, migrazioni di framework, consolidamento della sicurezza — richiede che ogni cambiamento passi gate automatici: senza test end-to-end su servizi reali, ogni release è un rischio.",
+    "painPoints": [
+      "Funzionalità critiche (prenotazioni, crediti, stanza di lezione) senza gate automatici completi",
+      "Migrazione del front-end da gestire senza interrompere lo sviluppo",
+      "Ambiente di sviluppo eterogeneo (database relazionale, cache, object storage) da riprodurre in modo affidabile"
+    ]
+  },
+
+  "constraints": {
+    "timeline": "Milestone incrementali, dal 2026",
+    "budget": "[DA COMPLETARE]",
+    "technical": [
+      "Migrazione del front-end documentata e verificata milestone per milestone",
+      "Test end-to-end su database e cache reali, non simulati",
+      "Sicurezza dell'accesso e dei dati della lesson room da consolidare (shadow access, cifratura, retention)"
+    ],
+    "compliance": [
+      "Privacy dei dati degli utenti e conservazione: [DA COMPLETARE]"
+    ]
+  },
+
+  "solution": {
+    "architecture": "Marketplace a tre attori (studenti, genitori, tutor): dashboard con ruoli, ricerca e prenotazione delle lezioni, sistema a crediti, lesson room con strumenti didattici collaborativi in tempo reale. Front-end static-first (Astro + TypeScript + Tailwind) con island React per le aree interattive; migrazione dal framework precedente documentata per milestone. Backend con API dedicata e migrazioni dello schema verificate con smoke test (upgrade → downgrade → reupgrade); stato applicativo su database relazionale, cache in-memory e object storage, tutti riproducibili in locale.",
+    "keyDecisions": [
+      "Front-end static-first (Astro) con island React solo dove serve interattività",
+      "Gate locale completo: nessun push senza suite verde (backend, web, client, engine)",
+      "Test end-to-end su database e cache reali, senza skip",
+      "Smoke test delle migrazioni dello schema (upgrade → downgrade → reupgrade)",
+      "Sviluppo per task con doppia revisione (specifica + qualità) sulle funzionalità della lesson room"
+    ],
+    "approach": "Sviluppo per milestone con piano documentato: task spezzati, revisione incrociata e gate CI locale completo (unit, integration, smoke) prima di ogni push."
+  },
+
+  "results": {
+    "metrics": [
+      {
+        "label": "Test end-to-end nella suite CI",
+        "value": "1.058 verdi (backend 847, web 105, client 76, engine 30)",
+        "isProxy": false,
+        "description": "Gate locale completato con database e cache reali, novembre 2026"
+      },
+      {
+        "label": "Smoke test migrazioni schema",
+        "value": "7 pass (upgrade, downgrade, reupgrade, dati preservati)",
+        "isProxy": false,
+        "description": "Verifica ripetibile delle migrazioni del database"
+      },
+      {
+        "label": "Metriche di business",
+        "value": "[DA COMPLETARE]",
+        "isProxy": false,
+        "description": "Utenti attivi, prenotazioni, retention: dati al momento della pubblicazione"
+      }
+    ],
+    "impact": "Piattaforma in evoluzione attiva con qualità verificata a ogni milestone: ogni funzionalità passa gate automatici end-to-end prima della pubblicazione. Impatto di business: [DA COMPLETARE]."
+  },
+
+  "tech": {
+    "stack": [
+      "Astro + TypeScript + Tailwind CSS",
+      "React (island interattive)",
+      "Python (API)",
+      "PostgreSQL",
+      "Redis",
+      "Object storage",
+      "LiveKit",
+      "Yjs"
+    ],
+    "tools": [
+      "Migrazioni schema con smoke test",
+      "Suite CI locale completa",
+      "Collaborazione real-time (Yjs)",
+      "Lesson room audio/video (LiveKit)"
+    ]
+  },
+
+  "role": [
+    "Architettura della piattaforma e del flusso a milestone",
+    "Migrazione del front-end static-first con island React",
+    "Backend: API, migrazioni schema, integrazione servizi",
+    "Lesson room con collaborazione real-time e strumenti didattici",
+    "Gate CI locale end-to-end su servizi reali"
+  ],
+
+  "links": {
+    "screenshots": []
+  },
+
+  "metadata": {
+    "duration": "Milestone incrementali dal 2026",
+    "year": 2026,
+    "language": "it"
+  }
+}
