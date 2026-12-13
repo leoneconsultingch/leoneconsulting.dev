@@ -1,0 +1,115 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-13",
+    "digest": "16668d1126212070bc7ddd1635a174e31a91aca05969e75c148552dea70d483d"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-13",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "The announced update",
+        "it": "L’aggiornamento annunciato"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Google says SynthID Detector checks uploaded images, video and audio for C2PA credentials and SynthID watermarks. The company also announced general availability of Verify AI API for images, combining C2PA credentials with AI image detection."
+        ],
+        "it": [
+          "Google comunica che SynthID Detector verifica immagini, video e audio caricati alla ricerca di credenziali C2PA e watermark SynthID. L’azienda ha inoltre annunciato la disponibilità generale di Verify AI API per le immagini, che riunisce credenziali C2PA e rilevamento di immagini generate con AI."
+        ]
+      },
+      "sourceIds": [
+        "synthid"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Where it may help an SME",
+        "it": "Dove può servire a una PMI"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "An SME receiving images from suppliers, agencies or contractors can use this development as a starting point for reviewing its editorial process. A provenance check may be useful, for example, before placing an image in a product listing, sales presentation or campaign.",
+          "The company should decide who collects the material, who performs the check and who approves its use. The information obtained can be kept with a reference to the file and the supplier’s instructions, so the decision can be reconstructed later."
+        ],
+        "it": [
+          "Una PMI che riceve immagini da fornitori, agenzie o collaboratori può usare questa novità come punto di partenza per rivedere il proprio processo editoriale. Il controllo della provenienza può essere utile, per esempio, prima di inserire un’immagine in una scheda prodotto, in una presentazione commerciale o in una campagna.",
+          "Conviene stabilire chi raccoglie il materiale, chi esegue la verifica e chi decide se approvarne l’uso. Le informazioni ottenute vanno conservate insieme al riferimento al file e alle indicazioni ricevute dal fornitore, così da poter ricostruire la decisione."
+        ]
+      },
+      "sourceIds": [
+        "synthid"
+      ]
+    },
+    {
+      "heading": {
+        "en": "A focused pilot",
+        "it": "Un pilot circoscritto"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "To start, we suggest selecting a limited set of images intended for publication and comparing a manual check with a possible API integration. The test set should include material with known provenance and cases with incomplete documentation.",
+          "Before testing, the team can define what to record, how to handle an inconclusive result and when to ask the supplier for clarification. It can also track the time required and the number of cases needing human review. These observations help determine whether an integration is useful for that specific workflow."
+        ],
+        "it": [
+          "Per iniziare, suggeriamo di scegliere un insieme limitato di immagini destinate alla pubblicazione e confrontare il controllo manuale con un eventuale passaggio integrato tramite API. Il gruppo di prova dovrebbe includere materiali di provenienza nota e casi per cui la documentazione è incompleta.",
+          "Prima della prova, il team può definire quali informazioni registrare, come gestire un esito inconcludente e quando chiedere chiarimenti al fornitore. Può anche osservare il tempo necessario e il numero di casi che richiedono una revisione umana. Questi dati servono a decidere se l’integrazione sia utile nel processo specifico."
+        ]
+      },
+      "sourceIds": [
+        "synthid"
+      ]
+    },
+    {
+      "heading": {
+        "en": "The decision remains editorial",
+        "it": "La decisione resta editoriale"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "A technical check adds information to the assessment, but does not replace a review of usage rights, context and content accuracy. The absence of detected credentials or watermarks alone does not establish how an image was created.",
+          "Before adopting the tool, the business should check the applicable conditions and assess which files are appropriate to upload. For uncertain cases, it helps to designate a decision maker and a way to obtain further information."
+        ],
+        "it": [
+          "Un controllo tecnico aggiunge elementi alla valutazione, ma non sostituisce la verifica dei diritti d’uso, del contesto e dell’accuratezza del contenuto. L’assenza di credenziali o watermark rilevati non basta, da sola, a stabilire come sia stata creata un’immagine.",
+          "Prima di adottare lo strumento, l’impresa dovrebbe verificare le condizioni applicabili e valutare quali file sia appropriato caricare. Per i casi dubbi, è utile prevedere una persona responsabile della decisione e un percorso per ottenere ulteriori informazioni."
+        ]
+      },
+      "sourceIds": [
+        "synthid"
+      ]
+    }
+  ],
+  "slug": "synthid-verificare-contenuti-visivi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-13",
+      "id": "synthid",
+      "publishedAt": "2026-12-10",
+      "publisher": "Google",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    }
+  ],
+  "summary": {
+    "en": "Google has updated SynthID Detector and made an image verification API available. For an SME, this is an opportunity to define provenance checks before using visual materials.",
+    "it": "Google ha aggiornato SynthID Detector e reso disponibile un’API per verificare immagini. Per una PMI, è l’occasione per definire controlli sulla provenienza dei materiali prima del loro utilizzo."
+  },
+  "title": {
+    "en": "Visual content and AI: how an SME can check provenance",
+    "it": "Contenuti visivi e AI: come verificare la provenienza in una PMI"
+  },
+  "topic": {
+    "en": "AI and content verification",
+    "it": "AI e verifica dei contenuti"
+  },
+  "updatedAt": "2026-12-13"
+}
