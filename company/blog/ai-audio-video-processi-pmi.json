@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-14",
+    "digest": "0fde539e55f5adc5814a10565c77302d9b1a1a3bbc754e57702d585b69e07e7a"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-14",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What OpenAI says",
+        "it": "Cosa dichiara OpenAI"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "OpenAI has introduced GPT-6.3 Astra as a model for professional tasks, software development and visual design. According to the provider, it can process motion and sound directly, relating speech, audio and actions. The announcement presents these capabilities as an extension beyond analysing transcripts or still images alone.",
+          "The source describes capabilities claimed by the provider. It does not establish how the model will perform on a particular company's recordings or what reliability it will achieve in an SME workflow."
+        ],
+        "it": [
+          "OpenAI ha presentato GPT-6.3 Astra come modello destinato a compiti professionali, sviluppo software e progettazione visiva. Secondo il fornitore, il modello può elaborare direttamente movimento e suono, mettendo in relazione parlato, audio e azioni. L'annuncio presenta queste capacità come un ampliamento rispetto all'analisi di sole trascrizioni o immagini statiche.",
+          "La fonte descrive capacità dichiarate dal fornitore. Non dimostra come il modello si comporterà su registrazioni aziendali specifiche né quale livello di affidabilità raggiungerà in un processo di una PMI."
+        ]
+      },
+      "sourceIds": [
+        "astra"
+      ]
+    },
+    {
+      "heading": {
+        "en": "A focused use case",
+        "it": "Un caso d'uso da circoscrivere"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "An SME could assess whether an internal training recording can support a first draft of operating instructions. The task should be specific: identify the steps shown, put them in the correct order and flag unclear passages. Someone familiar with the process would still need to review the draft.",
+          "Before the trial, select material the business is authorised to use and define which information may be processed. The intended readers, output format and review responsibility should also be clear. A simple demonstration video may provide a more manageable starting point than a varied archive."
+        ],
+        "it": [
+          "Una PMI potrebbe valutare se usare una registrazione di formazione interna per preparare una prima bozza di istruzioni operative. Il compito dovrebbe essere preciso: individuare i passaggi mostrati, riportarli nell'ordine corretto e segnalare quelli poco chiari. La bozza resterebbe da controllare con chi conosce il processo.",
+          "Prima della prova conviene scegliere materiali che l'azienda sia autorizzata a utilizzare e definire quali informazioni possono essere trattate. Vanno chiariti anche destinatari del documento, formato atteso e responsabilità della revisione. Un video dimostrativo semplice può offrire un punto di partenza più gestibile di un archivio eterogeneo."
+        ]
+      },
+      "sourceIds": [
+        "astra"
+      ]
+    },
+    {
+      "heading": {
+        "en": "How to check the result",
+        "it": "Come verificare il risultato"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Prepare a small set of examples with reference instructions checked by a knowledgeable person. Then compare each draft with the recording for missing or reordered steps, unsupported details and moments where audio or images could be misinterpreted. Uncertain passages should be flagged rather than filled in by assumption.",
+          "To decide whether to continue, also consider preparation and review time, how easily the draft can be corrected and whether it helps its intended readers. Comparison with the current method should include all necessary human work. No operational benefit should be assumed before the trial."
+        ],
+        "it": [
+          "Prepariamo un piccolo insieme di esempi con istruzioni di riferimento verificate da una persona competente. Confrontiamo poi la bozza con la registrazione: passaggi mancanti o invertiti, dettagli aggiunti senza riscontro e punti in cui audio e immagini possono essere interpretati male. I casi incerti dovrebbero essere evidenziati, non completati per supposizione.",
+          "Per decidere se proseguire, consideriamo anche il tempo di preparazione e revisione, la facilità di correggere la bozza e l'utilità per chi la userà. Il confronto con il metodo attuale deve includere tutto il lavoro umano necessario. Nessun beneficio operativo va dato per acquisito prima della prova."
+        ]
+      },
+      "sourceIds": [
+        "astra"
+      ]
+    },
+    {
+      "heading": {
+        "en": "From trial to possible integration",
+        "it": "Dalla prova all'eventuale integrazione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Only after a positive assessment would it make sense to examine how the draft could enter the existing document workflow. A prudent choice is to retain review before distribution and make the approved version identifiable. The applicable service terms and data handling should also be checked before using company materials.",
+          "If errors require too much correction or the recordings are unsuitable, the trial can end without integration. The deciding criterion is fitness for the specific process, not simply the availability of a new capability."
+        ],
+        "it": [
+          "Solo dopo una valutazione positiva avrebbe senso esaminare come inserire la bozza nel flusso documentale esistente. Una scelta prudente è mantenere la revisione prima della diffusione e rendere riconoscibile la versione approvata. Occorre inoltre verificare le condizioni applicabili al servizio e il trattamento dei dati prima di impiegare materiali aziendali.",
+          "Se gli errori richiedono troppe correzioni o le registrazioni non sono adatte, la prova può concludersi senza integrazione. Il criterio è l'idoneità al processo concreto, non la sola disponibilità di una nuova capacità."
+        ]
+      },
+      "sourceIds": [
+        "astra"
+      ]
+    }
+  ],
+  "slug": "ai-audio-video-processi-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-14",
+      "id": "astra",
+      "publishedAt": "2026-12-11",
+      "publisher": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    }
+  ],
+  "summary": {
+    "en": "OpenAI says GPT-6.3 Astra can process motion and sound directly. For an SME, the announcement suggests a focused trial using business materials, with human review and quality criteria defined before operational use.",
+    "it": "OpenAI dichiara che GPT-6.3 Astra può elaborare direttamente movimento e suono. Per una PMI, la novità suggerisce una prova circoscritta su materiali aziendali, con verifiche umane e criteri di qualità definiti prima dell'uso operativo."
+  },
+  "title": {
+    "en": "AI, audio and video: how to assess a useful SME pilot",
+    "it": "AI, audio e video: come valutare un pilot utile alla PMI"
+  },
+  "topic": {
+    "en": "Document AI and automation",
+    "it": "AI documentale e automazione"
+  },
+  "updatedAt": "2026-12-14"
+}
