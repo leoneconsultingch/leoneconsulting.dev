@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-15",
+    "digest": "b6b73827ffb0a9090d977989982fc5ef07c320b9f2b6ccc5f81a0c21a3e1c1cc"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-15",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "The research presented",
+        "it": "La ricerca presentata"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "IBM Research describes Programmatic Inference, a demonstration in which a generator produces a Python program tailored to a request. The program combines model calls with checks and can retry a failed call within a set attempt limit.",
+          "The demonstration uses the 3B and 8B versions of Granite 4.1. According to the researchers, average scores across seven instruction-following benchmarks increased by 4.7 and 5.3 points respectively compared with direct answers from the same models. These are research benchmark results, not predictions for a business workflow."
+        ],
+        "it": [
+          "IBM Research descrive Programmatic Inference, una dimostrazione in cui un generatore produce un programma Python specifico per la richiesta. Il programma combina chiamate a un modello con controlli e può ripetere una chiamata fallita entro un limite di tentativi.",
+          "La dimostrazione usa Granite 4.1 nelle versioni 3B e 8B. Secondo i ricercatori, sui sette benchmark di aderenza alle istruzioni considerati, i punteggi medi aumentano rispettivamente di 4,7 e 5,3 punti rispetto alla risposta diretta degli stessi modelli. Sono risultati dei benchmark riportati nella ricerca, non previsioni per un processo aziendale."
+        ]
+      },
+      "sourceIds": [
+        "proginf"
+      ]
+    },
+    {
+      "heading": {
+        "en": "A practical SME use case",
+        "it": "Un caso pratico per la PMI"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Consider an office receiving documents whose details must be entered into an internal record. An initial experiment could ask a model to propose fields while a program checks for required values and valid date formats. Incomplete documents should be flagged rather than having missing values filled in automatically.",
+          "Before testing, staff should agree on the important fields, permitted formats and where to find each detail in the document. A format check can catch a badly written date, but it cannot establish that the date is correct. That also requires comparison with the source."
+        ],
+        "it": [
+          "Immaginiamo un ufficio che riceve documenti con dati da riportare in una scheda interna. Un primo esperimento può chiedere al modello di proporre i campi, lasciando a un programma il controllo della presenza dei valori obbligatori e del formato delle date. I documenti incompleti dovrebbero essere segnalati, senza riempire automaticamente i vuoti.",
+          "Prima della prova conviene concordare con gli addetti quali campi contano, quali formati sono ammessi e dove cercare le informazioni nel documento. Un controllo sul formato può individuare una data scritta male, ma non dimostra che sia la data corretta: per questo serve anche un confronto con la fonte."
+        ]
+      },
+      "sourceIds": [
+        "proginf"
+      ]
+    },
+    {
+      "heading": {
+        "en": "From checks to review",
+        "it": "Dai controlli alla revisione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "The pilot should distinguish errors that rules can check from matters requiring judgment. For example, a total can be compared with the sum of its rows; interpreting an ambiguous clause calls for qualified review. A check performed by a model can also be wrong and should be evaluated as part of the system.",
+          "For each proposed record, it is useful to retain a reference to the document, the check results and any operator corrections. If retries do not resolve an anomaly, the workflow can stop and route the case to a person. Final entry into business systems should remain subject to the approvals required by the process."
+        ],
+        "it": [
+          "Il pilot dovrebbe distinguere gli errori verificabili con regole dagli aspetti che richiedono giudizio. Per esempio, si può controllare se un totale coincide con la somma delle righe; interpretare una clausola ambigua richiede invece una revisione competente. Anche un controllo espresso tramite modello può sbagliare e va valutato come parte del sistema.",
+          "È utile conservare, per ogni proposta, il riferimento al documento, l'esito dei controlli e le eventuali correzioni dell'operatore. Se i tentativi non risolvono un'anomalia, il flusso può fermarsi e passare il caso a una persona. L'inserimento definitivo nei sistemi aziendali dovrebbe restare soggetto alle autorizzazioni previste dal processo."
+        ]
+      },
+      "sourceIds": [
+        "proginf"
+      ]
+    },
+    {
+      "heading": {
+        "en": "How to evaluate the pilot",
+        "it": "Come valutare il pilot"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "To decide whether to proceed, choose a representative set of documents and compare the proposed records with results verified by staff. Measure correct and missing fields, undetected errors, cases sent for review and total time, including human correction.",
+          "The comparison should include the current workflow and a rules-based solution where applicable. It is also useful to check how the system handles documents unlike those tested and which data it is allowed to process. Only after those checks should the business decide whether to expand the scope: published benchmark results cannot replace a trial on its own documents."
+        ],
+        "it": [
+          "Per decidere se proseguire, scegliamo un insieme rappresentativo di documenti e confrontiamo le proposte con risultati verificati dagli addetti. Misuriamo campi corretti e mancanti, errori non rilevati, casi inviati a revisione e tempo complessivo, includendo la correzione umana.",
+          "Il confronto dovrebbe includere il lavoro attuale e una soluzione basata su regole, se applicabile. Vale anche la pena verificare come il sistema gestisce documenti diversi da quelli provati e quali dati può trattare. Solo dopo queste verifiche si può decidere se ampliare il perimetro: i risultati pubblicati sui benchmark non sostituiscono una prova sui propri documenti."
+        ]
+      },
+      "sourceIds": [
+        "proginf"
+      ]
+    }
+  ],
+  "slug": "ai-documentale-controlli-risposte",
+  "sources": [
+    {
+      "checkedAt": "2026-12-15",
+      "id": "proginf",
+      "publishedAt": "2026-12-14",
+      "publisher": "Hugging Face",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+    }
+  ],
+  "summary": {
+    "en": "An IBM Research demonstration explores programs that check and repair model responses. For an SME, the starting point is to define which checks the document workflow actually needs.",
+    "it": "Una dimostrazione di IBM Research esplora programmi che controllano e correggono le risposte di un modello. Per una PMI, il punto di partenza è definire quali verifiche servono davvero nel processo documentale."
+  },
+  "title": {
+    "en": "Document AI: how to check answers before using them",
+    "it": "AI documentale: come verificare le risposte prima di usarle"
+  },
+  "topic": {
+    "en": "Document AI and automation",
+    "it": "AI documentale e automazione"
+  },
+  "updatedAt": "2026-12-15"
+}
