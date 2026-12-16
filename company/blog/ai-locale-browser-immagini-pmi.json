@@ -1,0 +1,99 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-16",
+    "digest": "651d605dbcbaa4b1f737be02e330a76c19d7f80ced9dee0aa7d232cecf92356a"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-16",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "A library for local content generation",
+        "it": "Una libreria per generare contenuti in locale"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Hugging Face has introduced Diffusers.js, a JavaScript library for running diffusion models in a browser. The source describes uses including image creation and editing, short video generation and music. Execution uses WebGPU and the device's GPU; according to the provider, prompts and generated content remain on the device.",
+          "The library is in preview and its interface may change. First use requires downloading model weights, which can occupy several gigabytes; compatibility depends on the browser and device."
+        ],
+        "it": [
+          "Hugging Face ha presentato Diffusers.js, una libreria JavaScript per eseguire modelli di diffusione nel browser. La fonte descrive applicazioni per creare o modificare immagini, generare brevi video e musica. L'esecuzione utilizza WebGPU e la GPU del dispositivo; secondo il fornitore, prompt e contenuti generati rimangono sul dispositivo.",
+          "La libreria è in anteprima e la sua interfaccia può cambiare. Il primo utilizzo richiede il download dei pesi del modello, che possono occupare diversi gigabyte; la compatibilità dipende dal browser e dal dispositivo."
+        ]
+      },
+      "sourceIds": [
+        "diffusersjs"
+      ]
+    },
+    {
+      "heading": {
+        "en": "A focused pilot for communications",
+        "it": "Un pilot circoscritto per la comunicazione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "An SME could assess the creation of exploratory images for an internal presentation. The initial scope should identify who can generate content, which materials may be used as references and who approves the result before any external use.",
+          "Prepare representative requests and compare the results with the current workflow: relevance to the brief, readability, visual consistency and time spent on corrections. Generation is only one part of the process; selection, review and adaptation also need to be considered."
+        ],
+        "it": [
+          "Una PMI potrebbe valutare la creazione di immagini esplorative per una presentazione interna. Il perimetro iniziale dovrebbe indicare chi può generare contenuti, quali materiali possono essere usati come riferimento e chi approva il risultato prima di un eventuale impiego esterno.",
+          "Conviene preparare richieste rappresentative e confrontare i risultati con il lavoro svolto oggi: pertinenza rispetto al brief, leggibilità, coerenza visiva e tempo necessario per le correzioni. La generazione è solo una parte del processo; scelta, revisione e adattamento restano attività da considerare."
+        ]
+      },
+      "sourceIds": [
+        "diffusersjs"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Checks before integration",
+        "it": "Controlli prima dell'integrazione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Local execution is useful to verify, but it does not describe the whole application. Before using company materials, check model provenance, resource loading, any added services, file storage and access permissions. Model terms and the conditions governing generated content also deserve separate review.",
+          "The pilot should use devices actually available to the team and record initial download, storage needs, waiting times, errors and output quality. If a device is incompatible or a result is unusable, the workflow needs a clear alternative. Since the library is in preview, checking updates is prudent before relying on it for ongoing work.",
+          "The final decision can rest on observed results and the effort needed to maintain the integration. No overall productivity or confidentiality improvement should be assumed before testing in the company's own environment."
+        ],
+        "it": [
+          "L'esecuzione locale è un elemento utile da verificare, ma non descrive da sola l'intera applicazione. Prima di usare materiali aziendali, occorre controllare anche provenienza dei modelli, caricamento delle risorse, eventuali servizi aggiunti, salvataggio dei file e autorizzazioni di accesso. Le condizioni d'uso dei modelli e dei contenuti prodotti meritano una verifica separata.",
+          "Il pilot dovrebbe coinvolgere i dispositivi realmente disponibili e registrare download iniziale, spazio richiesto, tempi di attesa, errori e qualità ottenuta. Se un dispositivo non è compatibile o il risultato non è utilizzabile, il processo deve prevedere un'alternativa chiara. Poiché la libreria è in anteprima, è prudente verificare gli aggiornamenti prima di affidarle un'attività continuativa.",
+          "La decisione finale può basarsi sui risultati osservati e sul lavoro necessario per mantenere l'integrazione. Nessun miglioramento di produttività o riservatezza complessiva va dato per acquisito prima delle verifiche nel contesto aziendale."
+        ]
+      },
+      "sourceIds": [
+        "diffusersjs"
+      ]
+    }
+  ],
+  "slug": "ai-locale-browser-immagini-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-16",
+      "id": "diffusersjs",
+      "publishedAt": "2026-12-15",
+      "publisher": "Hugging Face",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs"
+    }
+  ],
+  "summary": {
+    "en": "Diffusers.js brings generative models into the browser. For an SME, a pilot can clarify device compatibility, image quality and data controls before the technology is integrated into a workflow.",
+    "it": "Diffusers.js porta modelli generativi nel browser. Per una PMI, un pilot può chiarire compatibilità dei dispositivi, qualità delle immagini e controlli sui dati prima di integrare la tecnologia in un processo."
+  },
+  "title": {
+    "en": "AI images in the browser: what to assess before a local project",
+    "it": "Immagini con AI nel browser: cosa valutare prima di un progetto locale"
+  },
+  "topic": {
+    "en": "Local models and integration",
+    "it": "Modelli locali e integrazione"
+  },
+  "updatedAt": "2026-12-16"
+}
