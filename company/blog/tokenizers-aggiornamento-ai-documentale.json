@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-17",
+    "digest": "fcc136c760cc2da35209de152ca53c3af976168b1de10f7b1fff6eec08625004"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-17",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What changed",
+        "it": "La novità"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "Hugging Face has announced version 1.0.0 of its tokenizers library, available for Python, Rust and JavaScript. The provider reports up to 50 times the speed of version 0.23 in its comparisons and identical token identifiers in 99.99% of the encodings examined.",
+          "The provider also notes intentional differences, including changes associated with updated Unicode tables and restoration of behavior from version 0.22. These figures describe the provider’s tests; they do not by themselves predict the effect on a business application."
+        ],
+        "it": [
+          "Hugging Face ha annunciato la versione 1.0.0 della libreria tokenizers, utilizzabile da Python, Rust e JavaScript. Secondo il fornitore, nei suoi confronti la nuova versione arriva fino a 50 volte la velocità della 0.23 e mantiene gli stessi identificativi dei token nel 99,99% delle codifiche esaminate.",
+          "Il fornitore segnala anche differenze intenzionali, legate tra l’altro a tabelle Unicode aggiornate e al ripristino di un comportamento della versione 0.22. I risultati dichiarati descrivono le prove del fornitore: non prevedono da soli l’effetto su un’applicazione aziendale."
+        ]
+      },
+      "sourceIds": [
+        "tokenizers"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Why this matters for documents",
+        "it": "Perché riguarda i documenti"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "A tokenizer divides text into units that a model can process. In a document workflow, its behavior can affect how content is represented before processing. A difference that is rare across an overall comparison may still matter if it affects characters or text frequently used by the business.",
+          "For an SME handling documents with a local model or an integrated application, the practical question is whether the upgrade preserves expected behavior on the materials actually processed. The reported speed increase does not automatically mean that the complete workflow will become proportionately faster."
+        ],
+        "it": [
+          "Il tokenizer suddivide il testo in unità che un modello può elaborare. In un processo documentale, il suo comportamento può incidere su come viene rappresentato il contenuto prima dell’elaborazione. Una differenza rara nel confronto complessivo può comunque meritare attenzione se interessa caratteri o testi usati spesso dall’azienda.",
+          "Per una PMI che gestisce documenti con un modello locale o integrato in un’applicazione, la domanda pratica è se l’aggiornamento conserva il comportamento atteso sui materiali effettivamente trattati. L’aumento di velocità dichiarato non equivale automaticamente a un processo completo altrettanto più rapido."
+        ]
+      },
+      "sourceIds": [
+        "tokenizers"
+      ]
+    },
+    {
+      "heading": {
+        "en": "A test before adoption",
+        "it": "Una prova prima dell’adozione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "A useful first step is to select a representative set of documents authorized for testing, including the languages, special characters and text formats found in daily work. Run the old and new versions on the same set, then compare both encoding differences and their effects on application outputs.",
+          "The people who use those outputs should take part in the review. For example, they can check whether an extraction retains the necessary fields or a search returns the expected passages. Examine mismatches individually, without assuming that every difference creates a meaningful error."
+        ],
+        "it": [
+          "Conviene selezionare un insieme rappresentativo di documenti autorizzati per la prova, includendo lingue, caratteri speciali e formati testuali presenti nel lavoro quotidiano. Sullo stesso insieme si possono confrontare le versioni precedente e nuova, controllando sia le differenze nella codifica sia gli effetti sulle risposte dell’applicazione.",
+          "La verifica dovrebbe coinvolgere chi usa i risultati: per esempio, controllando se un’estrazione conserva i campi necessari o se una ricerca restituisce i passaggi attesi. I casi discordanti vanno esaminati singolarmente, senza assumere che ogni differenza produca un errore significativo."
+        ]
+      },
+      "sourceIds": [
+        "tokenizers"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Deciding on the complete workflow",
+        "it": "Decidere sul processo completo"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "The decision can draw on total processing time, output quality and the work needed to handle observed differences. Record the version, test documents and acceptance criteria so the comparison can be repeated after later changes.",
+          "If results are acceptable, introduce the upgrade gradually while retaining a way to return to the previous version. If significant differences appear, the migration guide referenced by the provider is a starting point for examining them before wider use."
+        ],
+        "it": [
+          "La decisione può basarsi su tempo complessivo, qualità dei risultati e lavoro necessario per gestire le differenze osservate. È utile registrare versione, documenti di prova e criteri di accettazione, così da poter ripetere il confronto dopo modifiche successive.",
+          "Se i risultati sono adeguati, l’aggiornamento può essere introdotto gradualmente, mantenendo una procedura per tornare alla versione precedente. Se emergono differenze rilevanti, la guida di migrazione indicata dal fornitore offre un punto di partenza per esaminarle prima di estendere l’uso."
+        ]
+      },
+      "sourceIds": [
+        "tokenizers"
+      ]
+    }
+  ],
+  "slug": "tokenizers-aggiornamento-ai-documentale",
+  "sources": [
+    {
+      "checkedAt": "2026-12-17",
+      "id": "tokenizers",
+      "publishedAt": "2026-12-16",
+      "publisher": "Hugging Face",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
+    }
+  ],
+  "summary": {
+    "en": "Hugging Face has released tokenizers 1.0.0. For an SME using models on documents, the update is an opportunity to check compatibility and performance in its own workflow.",
+    "it": "Hugging Face ha rilasciato tokenizers 1.0.0. Per una PMI che usa modelli sui documenti, l’aggiornamento è un’occasione per verificare compatibilità e prestazioni sul proprio processo."
+  },
+  "title": {
+    "en": "Document AI: what to check when upgrading a tokenizer",
+    "it": "AI documentale: cosa verificare quando si aggiorna un tokenizer"
+  },
+  "topic": {
+    "en": "Document AI and local models",
+    "it": "AI documentale e modelli locali"
+  },
+  "updatedAt": "2026-12-17"
+}
