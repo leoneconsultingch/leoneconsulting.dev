@@ -1,0 +1,97 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2026-12-18",
+    "digest": "bfa835958f8f89a730c26718e395021af00e8d5d2d235d40d9b78ea9c58d4b2b"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2026-12-18",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What the experiment shows",
+        "it": "Che cosa mostra l’esperimento"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "An NVIDIA article published on Hugging Face compares two instructions for transcribing Arabic recordings with Nemotron 3.5 Transcribe. On the SADA test set of 6,189 clips, the reported word error rate falls from 56.55% with the English instruction to 45.27% with the Arabic one.",
+          "In the initial comparison, the audio, model, decoding settings and scoring method remain fixed. Both the language and wording of the instruction change, however. Follow-up experiments indicate that both contribute to the difference. The results apply to this model and test set."
+        ],
+        "it": [
+          "Un articolo NVIDIA pubblicato su Hugging Face confronta due istruzioni per trascrivere registrazioni in arabo con Nemotron 3.5 Transcribe. Sul test SADA, composto da 6.189 clip, il tasso di errore sulle parole riportato passa dal 56,55% con l’istruzione inglese al 45,27% con quella araba.",
+          "Nel confronto iniziale restano invariati audio, modello, impostazioni di decodifica e metodo di valutazione. Cambiano però sia la lingua sia la formulazione dell’istruzione. Gli esperimenti successivi indicano che entrambi gli aspetti contribuiscono alla differenza. I risultati riguardano questo modello e questo insieme di prova."
+        ]
+      },
+      "sourceIds": [
+        "transcribe"
+      ]
+    },
+    {
+      "heading": {
+        "en": "What this means for an SME",
+        "it": "La lettura per una PMI"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Transcription can be a first step towards making interviews, voice notes or business recordings searchable. If the text enters a document archive, initial errors can make material harder to find or its meaning harder to check.",
+          "Before choosing a configuration, clarify the intended use: is a verbatim transcript needed to preserve hesitations and repetitions, or should the text be cleaned up for reading? These requests should be evaluated separately because they produce documents for different purposes."
+        ],
+        "it": [
+          "Una trascrizione può essere il primo passaggio per rendere consultabili interviste, note vocali o registrazioni aziendali. Se il testo entra in un archivio documentale, gli errori iniziali possono rendere più difficile trovare un contenuto o verificarne il significato.",
+          "Prima di scegliere una configurazione, conviene chiarire l’uso previsto: serve una trascrizione letterale, utile a conservare esitazioni e ripetizioni, oppure un testo ripulito per la consultazione? Le due richieste vanno valutate separatamente, perché producono documenti con finalità diverse."
+        ]
+      },
+      "sourceIds": [
+        "transcribe"
+      ]
+    },
+    {
+      "heading": {
+        "en": "How to design a useful trial",
+        "it": "Come impostare una prova utile"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Select representative recordings and prepare reference transcripts checked by people competent in the language. Compare instructions in the spoken language and in English while keeping the request as consistent as possible; then test different wordings separately. Include the dialects and audio conditions relevant to the actual work.",
+          "Check not only words but also the writing system, names, numbers and any language switching. Record errors that affect the intended use and the work needed to correct them. Before integrating text into a business process, provide for human review and define who may access recordings and transcripts. The decision should depend on the trial results, not the published benchmark."
+        ],
+        "it": [
+          "Selezionare registrazioni rappresentative e predisporre trascrizioni di riferimento verificate da persone competenti nella lingua. Confrontare istruzioni nella lingua parlata e in inglese, mantenendo il più possibile costante la richiesta; poi provare formulazioni diverse separatamente. Includere i dialetti e le condizioni audio pertinenti al lavoro reale.",
+          "Controllare non solo le parole, ma anche il sistema di scrittura, i nomi, i numeri e gli eventuali cambi di lingua. Annotare gli errori che incidono sull’uso previsto e il lavoro necessario per correggerli. Prima di integrare il testo in un processo aziendale, prevedere una revisione umana e definire chi può consultare registrazioni e trascrizioni. La decisione dipenderà dai risultati della prova, non dal benchmark pubblicato."
+        ]
+      },
+      "sourceIds": [
+        "transcribe"
+      ]
+    }
+  ],
+  "slug": "trascrizione-arabo-istruzioni-pilot",
+  "sources": [
+    {
+      "checkedAt": "2026-12-18",
+      "id": "transcribe",
+      "publishedAt": "2026-12-18",
+      "publisher": "Hugging Face",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    }
+  ],
+  "summary": {
+    "en": "An experiment published on Hugging Face shows that instruction language and wording can affect transcription. SMEs should test both against their own recordings and documentation needs.",
+    "it": "Un esperimento pubblicato su Hugging Face mostra che lingua e formulazione delle istruzioni possono incidere sulla trascrizione. Per una PMI, la scelta va verificata sui propri audio e sulle proprie esigenze documentali."
+  },
+  "title": {
+    "en": "Arabic transcription: why the instruction language deserves testing",
+    "it": "Trascrizione in arabo: perché testare anche la lingua delle istruzioni"
+  },
+  "topic": {
+    "en": "Document AI and transcription",
+    "it": "AI documentale e trascrizione"
+  },
+  "updatedAt": "2026-12-18"
+}
