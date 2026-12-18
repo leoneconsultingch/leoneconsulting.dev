@@ -1,0 +1,100 @@
+{
+  "slug": "mission-control",
+  "title": "MissionControl — control plane self-hosted per agenti AI",
+  "client": "Interno (Leone Consulting)",
+  "sector": "AI Agents",
+  "published": false,
+
+  "problem": {
+    "description": "Più agenti AI (CLI agentiche diverse) lavorano in parallelo sugli stessi repository e sulla stessa macchina, ma senza una memoria condivisa: le sessioni non sanno cosa hanno fatto le precedenti, le priorità vivono in chat e note sparse, e due sessioni possono scrivere sullo stesso branch Git senza saperlo. Il coordinamento resta manuale e il contesto operativo si perde alla chiusura di ogni sessione.",
+    "painPoints": [
+      "Nessuna memoria cross-sessione: il contesto dei progetti si perde tra una sessione e l'altra",
+      "Conflitti VCS reali: due sessioni agente possono committare sullo stesso branch senza reciproca consapevolezza",
+      "Stato operativo (progetti, attività, servizi, porte) frammentato su strumenti diversi, senza una vista unica"
+    ]
+  },
+
+  "constraints": {
+    "timeline": "Sviluppo continuativo dal 2026, con iterazioni quotidiane",
+    "budget": "Interno: interamente self-hosted, zero costi di licenza",
+    "technical": [
+      "Nessun servizio cloud: API e dati restano sulla macchina locale",
+      "Agenti eterogenei (CLI diverse, sessioni parallele) da coordinare su repository multipli",
+      "Scritture sensibili (VCS, eliminazioni) da subordinare a autorizzazione esplicita"
+    ],
+    "compliance": [
+      "Nessun dato di cliente o di progetto su servizi di terze parti: tutto resta self-hosted"
+    ]
+  },
+
+  "solution": {
+    "architecture": "Control plane self-hosted con backend FastAPI e SPA React (Vite, TypeScript), eseguito come servizio utente systemd e raggiungibile solo in locale. Registry progetti con stato Git per repository; calendario e task con priorità; diario per progetto come memoria cross-sessione consultabile dagli agenti via API; registro centralizzato delle porte assegnate ai servizi, per evitare conflitti storici; broker di claim per branch: una sola sessione alla volta può rivendicare la scrittura su un branch, con TTL e dead-man switch; proposte HITL per le operazioni sensibili, approvate dall'operatore; audit trail delle azioni degli agenti.",
+    "keyDecisions": [
+      "Memoria operativa come prodotto first-class: diario per progetto e calendario esposti via API agli agenti",
+      "Claim per (repo, branch) con scadenza automatica: nato da un conflitto reale tra due sessioni agente sullo stesso branch",
+      "Scritture sensibili dietro proposta e approvazione umana (HITL), mai esecuzione diretta non autorizzata",
+      "Registry porte centralizzato: nessun servizio espone una porta senza registrazione",
+      "Backend e frontend separati (FastAPI + React), deploy come servizio utente systemd"
+    ],
+    "approach": "Evoluzione incrementale guidata da incidenti reali: ogni mancanza operativa (conflitto di branch, porta occupata, contesto perso) è diventata un modulo del control plane, con test e documentazione prima dell'estensione successiva."
+  },
+
+  "results": {
+    "metrics": [
+      {
+        "label": "Progetti tracciati nel registry",
+        "value": "oltre 50 repository con stato Git",
+        "isProxy": false,
+        "description": "Registry progetti con branch, stato dirty e ultimo commit per repository"
+      },
+      {
+        "label": "Memoria cross-sessione",
+        "value": "[DA COMPLETARE]",
+        "isProxy": false,
+        "description": "Numero di voci di diario per progetto al momento della pubblicazione"
+      },
+      {
+        "label": "Moduli operativi attivi",
+        "value": "[DA COMPLETARE]",
+        "isProxy": false,
+        "description": "Conteggio dei moduli del control plane (calendario, diario, claim VCS, registry porte, audit)"
+      }
+    ],
+    "impact": "In produzione interna quotidiana: coordinamento di sessioni agente multiple, pianificazione delle attività e alerting operativi passano dal control plane invece che da chat e note sparse. Metriche di impatto consolidate: [DA COMPLETARE]."
+  },
+
+  "tech": {
+    "stack": [
+      "FastAPI (Python)",
+      "React + Vite + TypeScript",
+      "systemd",
+      "Docker API",
+      "MCP"
+    ],
+    "tools": [
+      "Diario per progetto come memoria cross-sessione",
+      "Broker claim per branch con TTL e dead-man switch",
+      "Registry centralizzato delle porte",
+      "Workflow HITL per scritture sensibili",
+      "Audit trail delle azioni degli agenti"
+    ]
+  },
+
+  "role": [
+    "Architettura del control plane e del modello operativo (policy, HITL, audit)",
+    "Backend FastAPI: progetti, calendario, diario, claim VCS, registry porte",
+    "Frontend React per la dashboard operativa",
+    "Integrazione con gli agenti AI via API e protocolli agentic (MCP)",
+    "Deploy self-hosted come servizio utente systemd"
+  ],
+
+  "links": {
+    "screenshots": []
+  },
+
+  "metadata": {
+    "duration": "Sviluppo continuativo dal 2026",
+    "year": 2026,
+    "language": "it"
+  }
+}

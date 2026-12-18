@@ -1,0 +1,89 @@
+{
+  "slug": "ai-orchestrator",
+  "title": "Sovereign orchestration and observability for CLI agents",
+  "client": "Internal (Leone Consulting)",
+  "sector": "AI Agents",
+  "published": false,
+
+  "problem": {
+    "description": "Several agentic CLIs (OpenCode, Codex, Claude Code) used daily across different projects: each has its own transcript format, its own metrics, and no unified visibility over tokens and costs. SaaS tracking platforms require sending traces and data outside one's own machine, which is incompatible with a data sovereignty principle.",
+    "painPoints": [
+      "No unified view of tokens and costs across different agentic CLIs",
+      "Non-comparable metrics: every tool counts tokens its own way",
+      "Cloud observability implies data and traces leaving the machine"
+    ]
+  },
+
+  "constraints": {
+    "timeline": "Phased (inventory, adapters, rollups), since 2026",
+    "budget": "Internal: self-hosted Langfuse, zero SaaS costs",
+    "technical": [
+      "Parsing of each CLI's native transcripts without altering their behavior",
+      "Token normalization across providers with different models, counters and prices",
+      "A fully local tracking stack on an internal network"
+    ],
+    "compliance": [
+      "No data or trace leaves the machine: only code in the repository"
+    ]
+  },
+
+  "solution": {
+    "architecture": "Orchestration with a self-hosted Langfuse stack on an internal Docker network. One adapter per CLI: a pinned plugin for OpenCode, JSONL transcript parsers for Codex and Claude Code. A normalized-token library (chars/4 approximation) with permanent rollups, to compare sessions and providers on a common basis. Declarative configuration of the sessions to orchestrate and the budgets to track.",
+    "keyDecisions": [
+      "Self-hosted Langfuse on an internal network: observability without data leaving the machine",
+      "Per-CLI adapters instead of invasive wrappers: native transcript parsing (plugin, JSONL)",
+      "Normalized tokens (chars/4) for comparable metrics across heterogeneous providers",
+      "Permanent rollups to aggregate sessions and budgets without re-tracking everything"
+    ],
+    "approach": "Inventory before orchestration: mapping of CLIs and transcript formats, then incremental adapters, finally permanent metric aggregation."
+  },
+
+  "results": {
+    "metrics": [
+      {
+        "label": "Agentic CLIs integrated",
+        "value": "[TO BE COMPLETED]",
+        "isProxy": false,
+        "description": "Number of CLIs with an active adapter and locally collected traces"
+      },
+      {
+        "label": "Tracked sessions / permanent rollups",
+        "value": "[TO BE COMPLETED]",
+        "isProxy": false,
+        "description": "Session volumes and permanent aggregates at publication time"
+      }
+    ],
+    "impact": "Agentic sessions from different CLIs tracked in a single local observatory, with comparable tokens and costs; no data leaves the machine. Consolidated metrics: [TO BE COMPLETED]."
+  },
+
+  "tech": {
+    "stack": [
+      "TypeScript",
+      "Langfuse (self-hosted)",
+      "Docker",
+      "JSONL transcript parsing"
+    ],
+    "tools": [
+      "CLI adapters (OpenCode plugin, Codex/Claude Code parsers)",
+      "Normalized-token library (chars/4)",
+      "Permanent session and budget rollups"
+    ]
+  },
+
+  "role": [
+    "Orchestration and local tracking stack architecture",
+    "Adapters for agentic CLIs (plugin, transcript parsers)",
+    "Token normalization library and permanent rollups",
+    "Self-hosted deployment on an internal network"
+  ],
+
+  "links": {
+    "screenshots": []
+  },
+
+  "metadata": {
+    "duration": "Incremental phases since 2026",
+    "year": 2026,
+    "language": "en"
+  }
+}

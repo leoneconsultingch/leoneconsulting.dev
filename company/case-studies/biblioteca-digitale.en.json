@@ -1,0 +1,92 @@
+{
+  "slug": "biblioteca-digitale",
+  "title": "LLM digital library — taxonomy-driven catalog and local hybrid RAG",
+  "client": "Internal (Leone Consulting)",
+  "sector": "Knowledge Management",
+  "published": false,
+
+  "problem": {
+    "description": "A growing collection of LLM prompts, wikis and technical documents grows without organization: no stable classification, no versioning of entries, no way to verify that a prompt still works after a change. The knowledge is there, but over time it becomes neither retrievable nor reliable.",
+    "painPoints": [
+      "Prompts and documents scattered, with no shared classification or versioning",
+      "No automatic gate: a change can silently degrade a prompt without anyone noticing",
+      "Search unable to combine full-text and semantic matching over the same sources, with answers not traceable to verifiable sources"
+    ]
+  },
+
+  "constraints": {
+    "timeline": "Incremental phases, since 2026",
+    "budget": "Internal: in-house tooling, zero license costs",
+    "technical": [
+      "A stable, reusable classification as the catalog backbone (UDC taxonomy)",
+      "Verifiability: every entry must pass deterministic test cases in CI",
+      "Curation pipeline: drafts collected in a separate inbox, never mixed with the valid catalog"
+    ],
+    "compliance": [
+      "Only own or authorized sources and material; answers anchored to verifiable citations"
+    ]
+  },
+
+  "solution": {
+    "architecture": "An editorial catalog in Git: a canonical classification (categories, UDC domains, axes, books) defined in a single source file, entries versioned in YAML and organized by domain and operation, a curation inbox for unvalidated drafts, and deterministic per-entry test cases executed in CI as a quality gate. In-house tooling to validate, lint, render, evaluate and export the entries. The catalog is paired with a local hybrid RAG engine (BM25 full-text + semantic embeddings) over wikis and documents, with citable sources.",
+    "keyDecisions": [
+      "Declarative classification as the source of truth: the catalog is data, not free-form documentation",
+      "Deterministic quality gate in CI: every entry passes its own eval cases before merge",
+      "Curation/publication separation: a dedicated inbox for drafts, promotion only after validation",
+      "Local hybrid RAG (BM25 + embeddings) instead of semantic-only search, for verifiable citations",
+      "In-house tooling (validate, lint, render, eval, export) instead of external platforms"
+    ],
+    "approach": "Incremental phases with verified quality at each step: first the taxonomy and the catalog, then deterministic evals as a CI gate, finally hybrid RAG to query wikis and documents with citable sources."
+  },
+
+  "results": {
+    "metrics": [
+      {
+        "label": "Entries in the catalog",
+        "value": "[TO BE COMPLETED]",
+        "isProxy": false,
+        "description": "Count of validated entries at publication time"
+      },
+      {
+        "label": "Eval cases run in CI",
+        "value": "[TO BE COMPLETED]",
+        "isProxy": false,
+        "description": "Deterministic test cases executed as a per-entry quality gate"
+      }
+    ],
+    "impact": "The prompt → classification → CI validation → usage flow is repeatable and traceable; the hybrid RAG engine makes the knowledge base queryable with answers anchored to verifiable sources. Consolidated metrics: [TO BE COMPLETED]."
+  },
+
+  "tech": {
+    "stack": [
+      "YAML + Git",
+      "Python (in-house tooling)",
+      "CI quality gate",
+      "BM25",
+      "Semantic embeddings"
+    ],
+    "tools": [
+      "Canonical classification with UDC domains",
+      "Deterministic per-entry eval cases",
+      "Curation pipeline (inbox → validation → catalog)",
+      "Hybrid full-text + semantic RAG"
+    ]
+  },
+
+  "role": [
+    "Taxonomy and catalog data model design",
+    "Tooling development (validate, lint, render, eval, export)",
+    "Deterministic eval pipeline as a CI quality gate",
+    "Local hybrid RAG engine (BM25 + embeddings) over wikis and documents"
+  ],
+
+  "links": {
+    "screenshots": []
+  },
+
+  "metadata": {
+    "duration": "Incremental phases since 2026",
+    "year": 2026,
+    "language": "en"
+  }
+}

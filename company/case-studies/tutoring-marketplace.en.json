@@ -1,0 +1,102 @@
+{
+  "slug": "tutoring-marketplace",
+  "title": "Online tutoring marketplace platform",
+  "client": "[TO BE COMPLETED — contractual relationship to be confirmed before publication]",
+  "sector": "EdTech",
+  "published": false,
+
+  "problem": {
+    "description": "An online tutoring platform has to bring together students, parents and tutors: profiles, search, bookings, credits and a lesson room with collaborative tools. Continuous evolution — new features, framework migrations, security hardening — requires every change to pass automatic gates: without end-to-end tests on real services, every release is a risk.",
+    "painPoints": [
+      "Critical features (bookings, credits, lesson room) without complete automatic gates",
+      "A front-end migration to manage without interrupting development",
+      "A heterogeneous development environment (relational database, cache, object storage) to reproduce reliably"
+    ]
+  },
+
+  "constraints": {
+    "timeline": "Incremental milestones, since 2026",
+    "budget": "[TO BE COMPLETED]",
+    "technical": [
+      "Front-end migration documented and verified milestone by milestone",
+      "End-to-end tests on real databases and caches, not simulated ones",
+      "Lesson room access and data security to be consolidated (shadow access, encryption, retention)"
+    ],
+    "compliance": [
+      "User data privacy and retention: [TO BE COMPLETED]"
+    ]
+  },
+
+  "solution": {
+    "architecture": "A three-actor marketplace (students, parents, tutors): role-based dashboards, lesson search and booking, a credits system, and a lesson room with real-time collaborative teaching tools. Static-first front-end (Astro + TypeScript + Tailwind) with React islands for interactive areas; the migration from the previous framework is documented per milestone. The backend exposes a dedicated API with schema migrations verified by smoke tests (upgrade → downgrade → reupgrade); application state lives on a relational database, an in-memory cache and object storage, all reproducible locally.",
+    "keyDecisions": [
+      "Static-first front-end (Astro) with React islands only where interactivity is needed",
+      "Full local gate: no push without a green suite (backend, web, client, engine)",
+      "End-to-end tests on real databases and caches, with no skips",
+      "Schema migration smoke tests (upgrade → downgrade → reupgrade)",
+      "Task-based development with double review (spec + quality) on lesson room features"
+    ],
+    "approach": "Milestone-based development with a documented plan: tasks broken down, cross review and a complete local CI gate (unit, integration, smoke) before every push."
+  },
+
+  "results": {
+    "metrics": [
+      {
+        "label": "End-to-end tests in the CI suite",
+        "value": "1,058 green (backend 847, web 105, client 76, engine 30)",
+        "isProxy": false,
+        "description": "Local gate completed with a real database and cache, November 2026"
+      },
+      {
+        "label": "Schema migration smoke tests",
+        "value": "7 passing (upgrade, downgrade, reupgrade, data preserved)",
+        "isProxy": false,
+        "description": "Repeatable verification of database migrations"
+      },
+      {
+        "label": "Business metrics",
+        "value": "[TO BE COMPLETED]",
+        "isProxy": false,
+        "description": "Active users, bookings, retention: data at publication time"
+      }
+    ],
+    "impact": "A platform in active evolution with quality verified at every milestone: every feature passes automatic end-to-end gates before release. Business impact: [TO BE COMPLETED]."
+  },
+
+  "tech": {
+    "stack": [
+      "Astro + TypeScript + Tailwind CSS",
+      "React (interactive islands)",
+      "Python (API)",
+      "PostgreSQL",
+      "Redis",
+      "Object storage",
+      "LiveKit",
+      "Yjs"
+    ],
+    "tools": [
+      "Schema migrations with smoke tests",
+      "Complete local CI suite",
+      "Real-time collaboration (Yjs)",
+      "Audio/video lesson room (LiveKit)"
+    ]
+  },
+
+  "role": [
+    "Platform architecture and milestone-based workflow design",
+    "Static-first front-end migration with React islands",
+    "Backend: API, schema migrations, service integration",
+    "Lesson room with real-time collaboration and teaching tools",
+    "End-to-end local CI gate on real services"
+  ],
+
+  "links": {
+    "screenshots": []
+  },
+
+  "metadata": {
+    "duration": "Incremental milestones since 2026",
+    "year": 2026,
+    "language": "en"
+  }
+}
