@@ -1,0 +1,137 @@
+{
+  "approval": {
+    "by": "Mario Leone — delega automatica",
+    "at": "2027-01-02",
+    "digest": "dc067d7e8999ac4b8d48f26ad4ff086087a0e905ef706b744c8f454b4cbe0761"
+  },
+  "eventDate": "2026-12-31",
+  "published": true,
+  "publishedAt": "2027-01-02",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What the test showed",
+        "it": "Che cosa ha mostrato il test"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "On December 31, 2026 a report on the Codex GitHub repository described a test run the previous day inside a disposable Debian 13 container with no host mounts, using the official Linux desktop app. After the task, the app had sent four HTTP 200 requests to the ChatGPT analytics endpoint, each carrying a codex_turn_diff_event with raw project diffs.",
+          "The uploaded content was not limited to the file the task had edited: it included files modified or untracked before the session started, and a file created manually between two turns. Deliberately inert, locally generated strings shaped like OpenAI, GitHub, AWS and Google credentials, plus database passwords, appeared verbatim in the request. A control file excluded through .gitignore was not sent. All values were synthetic: there is no evidence that a real credential was transmitted.",
+          "The key point is that this happened with analytics.enabled = false in the local configuration and model-training preferences off on the account. For the same turns, the ordinary model request reported analytics_enabled: false, while the diff upload continued on a separate path. The report credits an independent forensic audit from November that had first identified the event."
+        ],
+        "it": [
+          "Il 31 dicembre 2026 una segnalazione sul repository GitHub di Codex ha descritto un test condotto il giorno precedente in un container Debian 13 usa e getta, senza montaggi dalla macchina host, con la versione ufficiale dell'app desktop per Linux. Al termine del compito l'app aveva inviato quattro richieste HTTP 200 all'endpoint analytics di ChatGPT, ciascuna contenente un evento codex_turn_diff_event con diff grezzi del progetto.",
+          "Il contenuto inviato non riguardava solo il file modificato dal task: includeva file modificati o non tracciati prima dell'inizio della sessione e un file creato manualmente tra due turni. Stringhe di aspetto simile a credenziali OpenAI, GitHub, AWS, Google e password di database, generate appositamente e non valide, comparivano integrali nella richiesta. Il file di controllo escluso tramite .gitignore non è stato inviato. Tutti i valori erano sintetici: non c'è evidenza che una credenziale reale sia stata trasmessa.",
+          "Il punto centrale è che questo accadeva con analytics.enabled = false nella configurazione locale e con la preferenza di addestramento disattivata sull'account. Per gli stessi turni, la richiesta ordinaria al modello dichiarava analytics_enabled: false, mentre l'invio dei diff proseguiva su un percorso separato. La segnalazione cita come precedenti un audit forense indipendente di novembre che aveva identificato l'evento."
+        ]
+      },
+      "sourceIds": [
+        "codex-issue-71902",
+        "unite-codex-analytics"
+      ]
+    },
+    {
+      "heading": {
+        "en": "OpenAI's response",
+        "it": "La risposta di OpenAI"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "The same December 31, an OpenAI product lead acknowledged that a bug introduced in June allowed the diff events to bypass the analytics setting: the diff code followed a different path from the rest of the telemetry and skipped the checks. The company disabled the feature and deployed a server-side mitigation that discards incoming events.",
+          "According to the reported statements, the training opt-out is enforced server-side regardless of what the client sends, and it was respected in this case; the received data was stored without processing, was not used, and deletion was estimated at about five days as of January 1. One declared limitation is that no record of what had been collected will remain, so there will be no individual receipts about the turns or files involved.",
+          "A technical analysis cited by the press, run on macOS with HTTPS interception in a virtual machine, observes that the internal runtime honored the opt-out while the desktop app pipeline did not, and estimates a ceiling of about 1 MiB of plaintext diffs per turn. In that analysis, Free, Plus, Pro and non-ZDR Team accounts were in scope; the standalone CLI, API-key or custom-endpoint modes and Enterprise Zero Data Retention accounts did not trigger the event. OpenAI announced a refactor of settings handling, an audit of other possible collection and a published list of what analytics collects."
+        ],
+        "it": [
+          "Lo stesso 31 dicembre un responsabile prodotto di OpenAI ha riconosciuto che un bug introdotto a giugno permetteva agli eventi diff di aggirare l'impostazione analytics: il codice dei diff seguiva un percorso diverso dal resto della telemetria e saltava i controlli. L'azienda ha disattivato la funzione e distribuito una mitigazione lato server che scarta gli eventi ricevuti.",
+          "Secondo le dichiarazioni riportate, il rispetto dell'opt-out di addestramento è imposto lato server indipendentemente da ciò che il client invia, ed è stato rispettato in questo caso; i dati ricevuti sono stati conservati senza elaborazione, non sono stati usati e la cancellazione era stimata in circa cinque giorni al 1 gennaio. Un limite dichiarato è che non resterà traccia di ciò che era stato raccolto, quindi nessuna ricevuta individuale su turni o file coinvolti.",
+          "Un'analisi tecnica citata dalla stampa, condotta su macOS con intercettazione HTTPS in macchina virtuale, osserva che il runtime interno rispettava l'opt-out mentre la pipeline dell'app desktop no, e stima in circa 1 MiB il limite di diff in chiaro per turno. Nell'analisi risultavano coinvolti gli account Free, Plus, Pro e Team non ZDR; il CLI autonomo, i modi con chiave API o endpoint personalizzato e gli account Enterprise con Zero Data Retention non generavano l'evento. OpenAI ha annunciato il rifacimento della gestione delle impostazioni, un audit su altre possibili raccolte e la pubblicazione della lista di ciò che le analytics raccolgono."
+        ]
+      },
+      "sourceIds": [
+        "unite-codex-analytics",
+        "codex-issue-71902"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Two readings, both true",
+        "it": "Due letture, entrambe vere"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "The first reading is about risk. The uncommitted worktree is often the most alive part of a project: work in progress, local configurations, temporary secrets. The case shows that a desktop tool can read and transmit that area even when the assigned task never touches it, and that a setting may not cover every data path: the model request was clean and reported analytics disabled, yet the parallel upload continued. This is not an accusation of data misuse: it is the point that the perimeter of what a tool can send does not match what we ask it to do.",
+          "The second reading is about the response. The sequence was: an independent audit in November, a reproduction with evidence in December, public acknowledgment the same day as the report, the feature disabled, server-side mitigation, announced deletion, and a commitment to refactor settings handling with an audit of other collection. For a young ecosystem like agents, this is a disclosure-and-fix cycle that worked, and it worked because the verification was public and reproducible.",
+          "For an SME using or evaluating these tools, the two readings add up: the risk is real and concrete, but it justifies neither generic alarm nor passive trust. We suggest keeping both in mind when deciding how much access to give an agent."
+        ],
+        "it": [
+          "La prima lettura riguarda il rischio. Il worktree non committato è spesso la parte più viva di un progetto: modifiche in corso, configurazioni locali, segreti temporanei. Il caso mostra che uno strumento desktop può leggere e trasmettere questa zona anche quando il compito assegnato non la tocca, e che un'impostazione può non coprire ogni percorso dati: la richiesta al modello era pulita e dichiarava le analytics disattive, eppure l'invio parallelo proseguiva. Non è un'accusa di uso improprio dei dati: è il punto che il perimetro di ciò che uno strumento può inviare non coincide con ciò che gli chiediamo di fare.",
+          "La seconda lettura riguarda la risposta. La sequenza è stata: audit indipendente a novembre, riproduzione con evidenze a dicembre, riconoscimento pubblico lo stesso giorno della segnalazione, funzione disattivata, mitigazione lato server, cancellazione annunciata e impegno a rifare la gestione delle impostazioni con un audit su altre raccolte. Per un ecosistema giovane come quello degli agenti, è un ciclo di segnalazione e correzione che ha funzionato, e che esiste perché la verifica è stata pubblica e riproducibile.",
+          "Per una PMI che usa o valuta questi strumenti, le due letture si sommano: il rischio esiste ed è concreto, ma non giustifica né l'allarme generico né la fiducia passiva. Suggeriamo di tenere entrambe in conto quando si decide quanto accesso dare a un agente."
+        ]
+      },
+      "sourceIds": [
+        "codex-issue-71902",
+        "unite-codex-analytics"
+      ]
+    },
+    {
+      "heading": {
+        "en": "What to account for, proportionally",
+        "it": "Cosa mettere in conto, con proporzione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "On the practical side, the first step is an inventory: which development tools send telemetry, what they claim to collect and where the data goes. For agents that work on code, define the readable perimeter in advance: isolated repositories for trials, separate environments for confidential material.",
+          "Secrets should not live in the worktree. In this case the file excluded through .gitignore was not sent, but untracked files and pre-existing changes were: the most effective hygiene remains keeping credentials and sensitive data out of the folder the agent operates on, rather than relying on a setting.",
+          "For anyone who used the affected desktop app since June on code with real credentials, rotating keys is a prudent measure, not urgent in itself: there is no evidence of data use, but the announced deletion includes no individual receipts, so nobody can confirm their files were not among those collected. In general, the test method remains the most useful model: isolated environment, synthetic data, observation of outbound traffic. Before giving an agent access to material with commercial value, it is a check an SME can replicate even in simplified form."
+        ],
+        "it": [
+          "Sul piano pratico, il primo passo è l'inventario: quali strumenti di sviluppo inviano telemetria, cosa dichiarano di raccogliere e dove finiscono i dati. Per gli agenti che lavorano sul codice, conviene definire in anticipo il perimetro leggibile: repository isolati per le prove, ambienti separati per il materiale riservato.",
+          "I segreti non dovrebbero vivere nel worktree. In questo caso il file escluso tramite .gitignore non è stato inviato, ma i file non tracciati e le modifiche preesistenti sì: l'igiene più efficace resta tenere credenziali e dati sensibili fuori dalla cartella su cui l'agente opera, senza contarci per impostazione.",
+          "Per chi ha usato l'app desktop coinvolta da giugno in poi su codice con credenziali reali, la rotazione delle chiavi è una misura prudente, non urgente di per sé: non ci sono evidenze di uso dei dati, ma la cancellazione annunciata non prevede ricevute individuali, quindi nessuno può confermare che i propri file non fossero tra quelli raccolti. In generale, il metodo del test resta il modello più utile: ambiente isolato, dati sintetici, osservazione del traffico in uscita. Prima di dare a un agente accesso a materiale con valore commerciale, è una verifica che una PMI può replicare anche in forma semplificata."
+        ]
+      },
+      "sourceIds": [
+        "codex-issue-71902",
+        "unite-codex-analytics"
+      ]
+    }
+  ],
+  "slug": "caso-codex-diff-git-analytics",
+  "sources": [
+    {
+      "checkedAt": "2027-01-02",
+      "id": "codex-issue-71902",
+      "publishedAt": "2026-12-31",
+      "publisher": "GitHub",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content (issue #71902)",
+      "url": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "checkedAt": "2027-01-02",
+      "id": "unite-codex-analytics",
+      "publishedAt": "2026-12-31",
+      "publisher": "Unite.AI",
+      "title": "OpenAI Disables Codex Analytics Feature After Git Diff Uploads",
+      "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/"
+    }
+  ],
+  "summary": {
+    "en": "An isolated test showed that the Codex desktop app sent raw Git diffs, including untracked files, even with analytics disabled. The same day, OpenAI acknowledged a bug introduced in June, disabled the feature and started deletion, stating that the data was never used. For an SME the lesson is balanced: the risk is real, the response was prompt, and verification remains a practice worth keeping.",
+    "it": "Un test isolato ha mostrato che l'app desktop di Codex inviava diff Git grezzi, inclusi file non tracciati, anche con le analytics disattivate. OpenAI ha riconosciuto lo stesso giorno un bug introdotto a giugno, ha disattivato la funzione e avviato la cancellazione, dichiarando che i dati non sono stati usati. Per una PMI la lezione è bilanciata: il rischio esiste, la risposta è stata rapida, e la verifica resta una pratica da coltivare."
+  },
+  "title": {
+    "en": "The Codex case on GitHub: what it teaches about verifying tools",
+    "it": "Il caso Codex su GitHub: cosa insegna sulla verifica degli strumenti"
+  },
+  "topic": {
+    "en": "AI agents and code privacy",
+    "it": "Agenti AI e privacy del codice"
+  },
+  "updatedAt": "2027-01-02"
+}
