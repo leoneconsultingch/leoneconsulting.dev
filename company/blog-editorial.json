@@ -19,6 +19,16 @@
       "format": "application-analysis",
       "level": "introductory"
     },
+    "caso-codex-diff-git-analytics": {
+      "section": "methods",
+      "topics": [
+        "ai",
+        "software",
+        "evaluation"
+      ],
+      "format": "analysis",
+      "level": "intermediate"
+    },
     "computer-use-pilot": {
       "section": "applications",
       "topics": [
