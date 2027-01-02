@@ -1,0 +1,115 @@
+{
+  "approval": {
+    "by": "Mario Leone",
+    "at": "2027-01-02",
+    "digest": "f7f3d25046174f9f625c17eaf0301a2c634533f4ebd8e316719348b94a59268e"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2027-01-02",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What Google describes",
+        "it": "Cosa descrive Google"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "In a collection of tips, Google describes using Gemini in Sheets to populate, categorize or research information, with web citations in cells. The collection also presents collaborative editing of Markdown files in Docs and Drive, with comments and version history."
+        ],
+        "it": [
+          "In una raccolta di suggerimenti, Google descrive l'uso di Gemini in Fogli per compilare, classificare o ricercare informazioni, con citazioni web nelle celle. La raccolta presenta anche la modifica collaborativa di file Markdown in Documenti e Drive, con commenti e cronologia delle versioni."
+        ]
+      },
+      "sourceIds": [
+        "google-tips"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Choose a task that can be checked",
+        "it": "Scegliere un compito verificabile"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "An SME could start with a list of products to categorize using descriptions already approved for the pilot. Before using AI, define the allowed categories, what each means and what should happen when a description is incomplete. A small set of examples classified by a person provides a reference for assessing the suggestions.",
+          "The spreadsheet should distinguish original data from generated results and make it clear who checked each row. For information drawn from the web, a link is a starting point: someone still needs to open the source and check that it actually supports the reported information."
+        ],
+        "it": [
+          "Una PMI potrebbe partire da un elenco di prodotti da classificare usando descrizioni già autorizzate per la prova. Prima di usare l'AI, conviene definire le categorie ammesse, il significato di ciascuna e il comportamento atteso quando una descrizione è incompleta. Un piccolo insieme di esempi classificati da una persona offre un riferimento per valutare le proposte.",
+          "Il foglio dovrebbe distinguere i dati originali dai risultati generati e lasciare visibile chi ha verificato ogni riga. Per le informazioni ricavate dal web, la presenza di un collegamento è un punto di partenza: occorre aprire la fonte e controllare che sostenga davvero il dato riportato."
+        ]
+      },
+      "sourceIds": [
+        "google-tips"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Organize instructions and review",
+        "it": "Organizzare istruzioni e revisione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "A shared document can hold instructions, examples and uncertain cases. Version history helps the team identify which instructions were used in the pilot. When an error appears, recording the correction and its reason makes it possible to update the examples without relying on memory.",
+          "Before entering company documents, check which information may be used in the selected tool and who can access the results. The team can begin with test data or material already approved for use, avoiding confidential content until it has completed an internal assessment."
+        ],
+        "it": [
+          "Un documento condiviso può raccogliere istruzioni, esempi e casi dubbi. La cronologia delle modifiche aiuta il gruppo a capire quale versione delle istruzioni è stata usata nella prova. Quando emerge un errore, annotare la correzione e il motivo permette di aggiornare gli esempi senza affidarsi alla memoria.",
+          "Prima di inserire documenti aziendali, è utile verificare quali informazioni possono essere usate nello strumento scelto e chi può accedere ai risultati. Per iniziare si possono impiegare dati di prova o contenuti già autorizzati, evitando di caricare materiale riservato senza una valutazione interna."
+        ]
+      },
+      "sourceIds": [
+        "google-tips"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Decide after the pilot",
+        "it": "Decidere dopo la prova"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "At the end, compare the classifications with the reference examples and record errors, unresolved cases and interventions needed. Also measure the time spent preparing data and checking output: a quick response may still require substantial review.",
+          "If the result is useful, the next step could be a repeatable procedure with clear responsibilities and human review before other systems are updated. Whether to expand its use depends on the results observed in that specific process, not solely on the features described by the provider."
+        ],
+        "it": [
+          "Al termine, confrontare le classificazioni con gli esempi di riferimento e registrare errori, casi non risolti e interventi necessari. Misurare anche il tempo impiegato per preparare i dati e controllare l'output: una risposta rapida può comunque richiedere una revisione impegnativa.",
+          "Se il risultato è utile, il passo successivo può essere una procedura ripetibile con responsabilità chiare e revisione umana prima di aggiornare altri sistemi. La decisione di ampliare l'uso dipende dai risultati osservati sul processo specifico, non dalle sole funzioni descritte dal fornitore."
+        ]
+      },
+      "sourceIds": [
+        "google-tips"
+      ]
+    }
+  ],
+  "slug": "ai-documenti-fogli-verifiche-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-22",
+      "id": "google-tips",
+      "publishedAt": "2026-12-21",
+      "publisher": "Google",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    }
+  ],
+  "summary": {
+    "en": "Google describes AI tools for documents and spreadsheets. For an SME, their value depends on how data is selected, results are checked and controls fit into everyday work.",
+    "it": "Google descrive strumenti AI per documenti e fogli di calcolo. Per una PMI, il valore dipende da come vengono scelti i dati, verificati i risultati e inseriti i controlli nel lavoro quotidiano."
+  },
+  "title": {
+    "en": "AI across documents and spreadsheets: how to design a useful pilot",
+    "it": "AI tra documenti e fogli di calcolo: come impostare una prova utile"
+  },
+  "topic": {
+    "en": "Document AI and automation",
+    "it": "AI documentale e automazione"
+  },
+  "updatedAt": "2026-12-22"
+}
