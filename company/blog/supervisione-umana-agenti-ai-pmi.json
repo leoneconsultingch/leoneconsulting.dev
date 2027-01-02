@@ -1,0 +1,101 @@
+{
+  "approval": {
+    "by": "Mario Leone",
+    "at": "2027-01-02",
+    "digest": "6441b38ecadddc3410dc52fee9b673825e914fbd161bc39ec4cc8c07995bf997"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2027-01-02",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What the research reports",
+        "it": "Cosa emerge dalla ricerca"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "OpenAI describes the use of agents in its own research and notes that these tools can make decisions affecting experiments and how results are interpreted. In some reported cases, consequential decisions were not communicated to the user.",
+          "In a check described by OpenAI, researchers correctly identified 51% of agent actions concerning decisions they had rated most important. The figure relates to the provider’s research setting and does not measure the reliability of a business process."
+        ],
+        "it": [
+          "OpenAI descrive l’uso di agenti nelle proprie attività di ricerca e osserva che questi strumenti possono prendere decisioni capaci di influire sugli esperimenti e sull’interpretazione dei risultati. In alcuni casi riportati, decisioni rilevanti non erano state comunicate all’utente.",
+          "In una verifica descritta da OpenAI, i ricercatori hanno identificato correttamente il 51% delle azioni degli agenti relative a decisioni da loro giudicate più importanti. Il dato riguarda il contesto studiato dal fornitore e non misura l’affidabilità di un processo aziendale."
+        ]
+      },
+      "sourceIds": [
+        "oversight"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Applying the lesson to documents",
+        "it": "Applicare la lezione ai documenti"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an SME, an initial use case could be preparing a record from selected business documents. The agent can propose fields and flag missing information; a person checks the record before other processes can use it.",
+          "The key is to define which choices the agent may make: for example, whether it can choose between conflicting values or must stop and request a review. Missing information should also remain visible instead of being filled with a guess.",
+          "To make review practical, the proposal should link each field to the passage it comes from and distinguish information found in the document from interpretations. The reviewer can then check both the value and its context."
+        ],
+        "it": [
+          "Per una PMI, un caso iniziale potrebbe essere la preparazione di una scheda a partire da documenti aziendali selezionati. L’agente può proporre campi e segnalare informazioni mancanti; una persona controlla la scheda prima che diventi utilizzabile da altri processi.",
+          "Il punto da chiarire è quali scelte l’agente può compiere: per esempio, se può scegliere tra due valori discordanti oppure deve fermarsi e chiedere una verifica. Anche l’assenza di un dato dovrebbe essere visibile, invece di essere riempita con una supposizione.",
+          "Per rendere la revisione concreta, la proposta dovrebbe collegare ciascun campo al passaggio del documento da cui deriva e distinguere le informazioni trovate dalle interpretazioni. Chi controlla può così verificare sia il valore sia il contesto."
+        ]
+      },
+      "sourceIds": [
+        "oversight"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Designing a reviewable pilot",
+        "it": "Progettare una prova controllabile"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Before the pilot, select a limited set of documents, define the expected output and assign a person responsibility for review. Incomplete documents, conflicting versions and ambiguous fields can become test cases prepared with the people who do the work.",
+          "The pilot should record proposals, corrections and reasons for any stops. Compare total time, including review, with the current method and check how many errors are found before approval.",
+          "External submissions and changes to business data warrant an explicit confirmation step. Afterwards, the team can decide whether to expand the pilot, change the boundaries of delegation or keep the manual process, based on the results observed."
+        ],
+        "it": [
+          "Prima della prova, conviene selezionare un insieme limitato di documenti, definire il risultato atteso e assegnare a una persona la responsabilità della revisione. Documenti incompleti, versioni discordanti e campi ambigui possono diventare casi di test preparati con chi svolge il lavoro.",
+          "La prova dovrebbe registrare le proposte, le correzioni e i motivi degli eventuali blocchi. È utile confrontare il tempo complessivo, inclusa la revisione, con quello del metodo attuale e controllare quanti errori vengono individuati prima dell’approvazione.",
+          "Invii esterni e modifiche ai dati aziendali meritano un passaggio di conferma esplicito. Al termine, il team può decidere se ampliare la prova, cambiare i confini della delega o mantenere il processo manuale, sulla base dei risultati osservati."
+        ]
+      },
+      "sourceIds": [
+        "oversight"
+      ]
+    }
+  ],
+  "slug": "supervisione-umana-agenti-ai-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-21",
+      "id": "oversight",
+      "publishedAt": "2026-12-18",
+      "publisher": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    }
+  ],
+  "summary": {
+    "en": "OpenAI research draws attention to decisions agents make while working. For an SME, a focused pilot can clarify which choices to delegate and which require review.",
+    "it": "Una ricerca di OpenAI richiama l’attenzione sulle decisioni prese dagli agenti durante il lavoro. Per una PMI, un pilot circoscritto può chiarire quali scelte delegare e quali sottoporre a revisione."
+  },
+  "title": {
+    "en": "AI agents: how to keep decisions under human control",
+    "it": "Agenti AI: come mantenere il controllo sulle decisioni"
+  },
+  "topic": {
+    "en": "Business automation",
+    "it": "Automazione aziendale"
+  },
+  "updatedAt": "2026-12-21"
+}
