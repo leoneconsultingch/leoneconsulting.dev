@@ -1,0 +1,117 @@
+{
+  "approval": {
+    "by": "Mario Leone",
+    "at": "2027-01-02",
+    "digest": "cc778855058d398c759cd8da22f6db8a3f263bb00b096cda1851d56e921bbb00"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2027-01-02",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "What Google reports",
+        "it": "Cosa riporta Google"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "In its review of 2026, Google mentions the open Gemma 4 models and Gemma 4 12B, described as designed to run on a laptop. The same review cites Gemini updates for Docs, Sheets, Slides and Drive.",
+          "The available recap does not specify device requirements, usage terms or performance on business documents. These points remain to be checked before selecting a model or designing an integration."
+        ],
+        "it": [
+          "Nel riepilogo delle proprie iniziative del 2026, Google menziona i modelli aperti Gemma 4 e Gemma 4 12B, presentato come progettato per funzionare su un laptop. La stessa rassegna cita aggiornamenti Gemini per Documenti, Fogli, Presentazioni e Drive.",
+          "Il riepilogo non specifica, nel testo disponibile, requisiti del dispositivo, condizioni di utilizzo o prestazioni su documenti aziendali. Questi aspetti restano da verificare prima di scegliere un modello o progettare un'integrazione."
+        ]
+      },
+      "sourceIds": [
+        "google-recap"
+      ]
+    },
+    {
+      "heading": {
+        "en": "A focused use case",
+        "it": "Un caso d'uso circoscritto"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an SME, one possible experiment is to classify a set of test documents or extract a few fields from forms with a recurring structure. Choose a task that already has an owner, understandable instructions and a verifiable result, initially avoiding automatic actions in business systems.",
+          "Before testing, the team can prepare representative examples, including incomplete documents and ambiguous cases, alongside expected answers. Data must be authorized for the test; having a model on a device alone does not establish how every part of the process handles data."
+        ],
+        "it": [
+          "Per una PMI, un possibile esperimento è classificare un insieme di documenti di prova oppure estrarre pochi campi da moduli con struttura ricorrente. Conviene scegliere un'attività che abbia già un responsabile, istruzioni comprensibili e un risultato verificabile, evitando inizialmente azioni automatiche sui sistemi aziendali.",
+          "Prima della prova, il team può preparare esempi rappresentativi, inclusi documenti incompleti e casi ambigui, insieme alle risposte attese. I dati usati devono essere autorizzati per il test; la presenza di un modello sul dispositivo, da sola, non dimostra come vengano gestiti tutti i dati del processo."
+        ]
+      },
+      "sourceIds": [
+        "google-recap"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Checks and comparison",
+        "it": "Controlli e confronto"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "During the pilot, a person can compare each result with the original document and record errors, missing fields and required corrections. Measure total time as well, including review: a quick output does not necessarily remove the checking workload.",
+          "The comparison should include the current process and, where relevant, an alternative integrated into existing tools. For each option, clarify availability, usage terms, technical requirements and data handling. No improvement in time or quality should be assumed before testing."
+        ],
+        "it": [
+          "Durante il pilot, una persona può confrontare ogni risultato con il documento originale e registrare errori, campi mancanti e correzioni necessarie. È utile rilevare anche il tempo complessivo, compresa la revisione: un output rapido non elimina necessariamente il lavoro di controllo.",
+          "Il confronto dovrebbe includere il processo attuale e, se pertinente, un'alternativa integrata negli strumenti già usati. Per ciascuna opzione vanno chiariti disponibilità, condizioni d'uso, requisiti tecnici e gestione dei dati. Nessun miglioramento di tempo o qualità va dato per acquisito prima della prova."
+        ]
+      },
+      "sourceIds": [
+        "google-recap"
+      ]
+    },
+    {
+      "heading": {
+        "en": "From pilot to decision",
+        "it": "Dalla prova alla decisione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "Before expanding the work, the SME can agree on a quality threshold suited to the task and identify cases that always require review. If connecting to a document repository or business application is considered, define permissions, access checks and a procedure for correcting errors.",
+          "The final decision depends on observed results for the selected documents and on whether ongoing management is sustainable. If quality is insufficient, narrowing the task or retaining the existing process are useful outcomes of the assessment."
+        ],
+        "it": [
+          "Prima di estendere il lavoro, la PMI può concordare una soglia di qualità adatta all'attività e stabilire quali casi richiedono sempre revisione. Se si valuta un collegamento a un archivio o a un gestionale, servono permessi definiti, controlli sugli accessi e una procedura per correggere gli errori.",
+          "La decisione finale dipende dai risultati osservati sui documenti scelti e dalla sostenibilità della gestione. Se la qualità non è sufficiente, restringere il compito o mantenere il processo esistente sono esiti utili della valutazione."
+        ]
+      },
+      "sourceIds": [
+        "google-recap"
+      ]
+    }
+  ],
+  "slug": "gemma-4-modelli-locali-pmi",
+  "sources": [
+    {
+      "checkedAt": "2026-12-31",
+      "id": "google-recap",
+      "publishedAt": "2026-12-29",
+      "publisher": "Google",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    }
+  ],
+  "summary": {
+    "en": "Google includes Gemma 4 and a version designed for laptops in its 2026 recap. For an SME, the choice calls for a test on its own documents, with human checks and defined evaluation criteria.",
+    "it": "Google include Gemma 4 e una versione progettata per laptop nel riepilogo del 2026. Per una PMI, la scelta richiede una prova sui propri documenti, con controlli umani e criteri di valutazione definiti."
+  },
+  "title": {
+    "en": "AI models on a laptop: how to assess a document pilot",
+    "it": "Modelli AI su laptop: come valutare un pilot documentale"
+  },
+  "topic": {
+    "en": "Local models and document AI",
+    "it": "Modelli locali e AI documentale"
+  },
+  "updatedAt": "2026-12-31"
+}
