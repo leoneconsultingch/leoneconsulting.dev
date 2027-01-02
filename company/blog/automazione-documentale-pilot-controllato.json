@@ -1,0 +1,97 @@
+{
+  "approval": {
+    "by": "Mario Leone",
+    "at": "2027-01-02",
+    "digest": "ede8de91917467597b9419cb571ba3c7c8ed5388b1483e998444cf0571e85f9d"
+  },
+  "eventDate": null,
+  "published": true,
+  "publishedAt": "2027-01-02",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "heading": {
+        "en": "An administrative workflow example",
+        "it": "Un caso di lavoro amministrativo"
+      },
+      "kind": "fact",
+      "paragraphs": {
+        "en": [
+          "In a case published by OpenAI, a small financial advisory firm describes using ChatGPT to split and name PDF files and transfer information from emails into forms. The firm also reports developing a workflow to retain communication records.",
+          "According to the account, a person always reviews AI output and a second person checks client-facing material. The case describes one organization's practices; it does not establish that the same approach suits every workflow."
+        ],
+        "it": [
+          "In un caso pubblicato da OpenAI, una piccola società di consulenza finanziaria descrive l'uso di ChatGPT per separare e nominare file PDF e trasferire informazioni da email a moduli. La società riferisce anche di avere sviluppato un flusso per conservare registri delle comunicazioni.",
+          "Secondo il racconto, una persona controlla sempre i risultati dell'AI e una seconda verifica i materiali destinati ai clienti. Il caso descrive le pratiche di una singola organizzazione: non dimostra che lo stesso approccio sia adatto a ogni processo."
+        ]
+      },
+      "sourceIds": [
+        "openai-case"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Choose a workflow to test",
+        "it": "Scegliere un flusso da provare"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "For an SME, a focused trial could prepare a draft form from sample documents. Before choosing a tool, list the required fields, identify where they appear in the documents and decide who checks the draft. When information is missing or ambiguous, the workflow should flag it rather than fill it in by guessing.",
+          "Collect varied examples, including incomplete documents and unusual formats. Comparing the trial with current work helps determine whether data preparation and error correction make the solution useful in practice."
+        ],
+        "it": [
+          "Per una PMI, una prova circoscritta potrebbe preparare una bozza di modulo a partire da documenti campione. Prima di scegliere lo strumento, conviene elencare i campi richiesti, indicare dove si trovano nei documenti e definire chi controlla la bozza. Se un dato manca o è ambiguo, il flusso dovrebbe segnalarlo invece di completarlo per supposizione.",
+          "È utile raccogliere esempi diversi, inclusi documenti incompleti e formati insoliti. Il confronto con il lavoro svolto oggi aiuta a capire se la preparazione dei dati e la correzione degli errori rendono la soluzione effettivamente utile."
+        ]
+      },
+      "sourceIds": [
+        "openai-case"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Checks before integration",
+        "it": "Controlli prima dell'integrazione"
+      },
+      "kind": "analysis",
+      "paragraphs": {
+        "en": [
+          "During the trial, a person can compare each field with its source and record errors, corrections and total time. A correct draft should be distinguished from a completed task: submitting a form or updating a record requires a separate decision and appropriate permissions.",
+          "Before using real documents, the business should check which information may be processed, who can access it and the terms offered by the selected service. Integration with existing systems should follow a clear assignment of responsibilities, exception handling and a way to stop the workflow. The trial's results, rather than the published example alone, should guide the decision."
+        ],
+        "it": [
+          "Durante la prova, una persona può confrontare ogni campo con la fonte e registrare errori, correzioni e tempi complessivi. Conviene distinguere una bozza corretta da un'attività completata: inviare un modulo o aggiornare un archivio richiede una decisione separata e permessi appropriati.",
+          "Prima di usare documenti reali, l'azienda dovrebbe verificare quali informazioni possono essere trattate, chi può accedervi e quali condizioni offre il servizio scelto. Un'integrazione con i sistemi esistenti va valutata solo dopo aver chiarito responsabilità, gestione delle eccezioni e possibilità di interrompere il flusso. I risultati della prova, non il solo esempio pubblicato, guideranno la decisione."
+        ]
+      },
+      "sourceIds": [
+        "openai-case"
+      ]
+    }
+  ],
+  "slug": "automazione-documentale-pilot-controllato",
+  "sources": [
+    {
+      "checkedAt": "2026-12-20",
+      "id": "openai-case",
+      "publishedAt": "2026-12-18",
+      "publisher": "OpenAI",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    }
+  ],
+  "summary": {
+    "en": "A case published by OpenAI describes administrative tasks using AI tools. For an SME, the starting point is a limited workflow with checks on data, exceptions and human review.",
+    "it": "Un caso pubblicato da OpenAI mostra attività amministrative affidate a strumenti AI. Per una PMI, il punto di partenza è scegliere un flusso limitato e verificare dati, eccezioni e revisione umana."
+  },
+  "title": {
+    "en": "Document automation: how to design a controlled pilot",
+    "it": "Automazione documentale: come progettare un pilot controllato"
+  },
+  "topic": {
+    "en": "Document AI and automation",
+    "it": "AI documentale e automazione"
+  },
+  "updatedAt": "2026-12-20"
+}
