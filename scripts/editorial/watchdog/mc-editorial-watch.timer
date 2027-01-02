@@ -1,0 +1,12 @@
+[Unit]
+Description=Watchdog editoriale orario
+
+[Timer]
+OnBootSec=10min
+OnUnitInactiveSec=1h
+AccuracySec=5min
+Persistent=yes
+Unit=mc-editorial-watch.service
+
+[Install]
+WantedBy=timers.target

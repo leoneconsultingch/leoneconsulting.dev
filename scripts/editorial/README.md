@@ -279,3 +279,11 @@ Revoca (kill switch): `python -m missioncontrol.editorial_mandate revoke`
 in MissionControl. Consegna e sync smettono di auto-pubblicare, il worker
 rifiuta gli incarichi mandate non ancora sottomessi; il ritiro resta
 l'uscita di sicurezza per gli articoli già pubblicati.
+
+## Watchdog della pipeline
+
+Il watchdog orario in `watchdog/` (script + unit utente systemd) controlla
+backend, supporto FIDO2, heartbeat del worker publisher, backlog `auto_block`
+e consegna del runner: alle anomalie crea eventi calendario priorità alta su
+MissionControl. Attivo dal 02/01/2027 dopo l'incidente di 13 giorni senza
+allarmi; dettagli e installazione in `watchdog/README.md`.

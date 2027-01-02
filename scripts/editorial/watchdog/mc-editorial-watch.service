@@ -1,0 +1,11 @@
+[Unit]
+Description=Watchdog pipeline editoriale blog (MissionControl -> calendario)
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/mc-editorial-watch
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+Nice=10

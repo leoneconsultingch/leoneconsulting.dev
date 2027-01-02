@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Watchdog pipeline editoriale MissionControl -> allarmi su calendario.
+
+Check: backend raggiungibile, supporto FIDO2, heartbeat worker publisher,
+backlog auto_block, consegna runner nelle ultime 26 ore.
+Anomalia -> evento calendario alta/media priorita' su leoneconsulting.dev
+(deduplicato per titolo, solo eventi aperti del giorno).
+"""
+import json
+import sys
+import urllib.error
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+BASE = "http://127.0.0.1:18000"
+PROJECT = "leoneconsulting.dev"
+BACKLOG_LIMIT = 3
+RUNNER_HOURS = 26
+TODAY = date.today().isoformat()
+
+
+def get(path):
+    with urllib.request.urlopen(BASE + path, timeout=15) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def calendar_post(event):
+    request = urllib.request.Request(
+        BASE + "/api/calendar/events",
+        data=json.dumps(event).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(request, timeout=15) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def open_events():
+    events = get(f"/api/calendar/events?day={TODAY}&project={PROJECT}")
+    if isinstance(events, dict):
+        events = events.get("events", [])
+    return [e for e in events if not e.get("done")]
+
+
+def alert(title, priority, notes):
+    if any(e.get("title") == title for e in open_events()):
+        return f"deduplicato: {title}"
+    calendar_post({
+        "title": title,
+        "date": TODAY,
+        "priority": priority,
+        "project": PROJECT,
+        "notes": notes,
+    })
+    return f"allarme creato: {title}"
+
+
+def main():
+    problems = []
+    try:
+        fido = get("/api/editorial/fido/status")
+    except (urllib.error.URLError, OSError, ValueError) as exc:
+        print(alert("EDITORIAL KO: MissionControl backend irraggiungibile",
+                    "alta", f"Watchdog: {exc}. Verificare missioncontrol.service."))
+        return 1
+    if not fido.get("available"):
+        problems.append(alert(
+            "EDITORIAL KO: supporto FIDO2 non disponibile",
+            "alta",
+            "fido2 assente nel venv del backend (extra 'editorial'). "
+            "Fix: uv pip install --python .venv fido2==2.2.1 + restart missioncontrol."))
+    if fido.get("blocked_reason"):
+        problems.append(alert(
+            "EDITORIAL KO: YubiKey bloccata",
+            "alta",
+            f"blocked_reason: {fido['blocked_reason']}"))
+    data = get("/api/editorial")
+    capability = data.get("publicationCapability") or {}
+    if not capability.get("enabled"):
+        problems.append(alert(
+            "EDITORIAL KO: worker publisher non disponibile",
+            "alta",
+            f"Heartbeat mc-editorial-publisher stallo o preflight fallita. "
+            f"Reason: {capability.get('reason') or 'n/d'}. "
+            "Verificare systemctl --user status mc-editorial-publisher.timer (utente mario)."))
+    items = data.get("items", [])
+    blocked = [i for i in items if i.get("auto_block")]
+    if len(blocked) > BACKLOG_LIMIT:
+        problems.append(alert(
+            f"EDITORIAL KO: backlog auto_block in crescita ({len(blocked)})",
+            "alta",
+            "Gate mandato falliscono all'arrivo: " + "; ".join(
+                f"{i['post'].get('slug')} [{i['auto_block'].get('code')}]"
+                for i in blocked[:5]) + f" (+{max(0, len(blocked) - 5)})"))
+    newest = max(
+        (datetime.fromisoformat(i["post"].get("updatedAt") or "2000-01-01").date()
+         for i in items),
+        default=date.min)
+    if newest < date.today() - timedelta(hours=RUNNER_HOURS):
+        problems.append(alert(
+            "EDITORIAL: runner non consegna da oltre 26h",
+            "media",
+            f"Ultima bozza ricevuta: {newest.isoformat()}. Verificare "
+            "mc-ai-editorial.timer (utente mario) e journal del runner."))
+    if problems:
+        print("\n".join(problems))
+        return 1
+    print(f"ok: fido available, worker ready, backlog {len(blocked)}, "
+          f"ultima consegna {newest.isoformat()}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
